@@ -4,9 +4,9 @@
 
 1. Recommended: install an IDE, e.g. [PyCharm](https://www.jetbrains.com/pycharm/)
 
-1. Clone HQ: clone https://github.com/ICTU/quality-report.git
+1. Clone HQ: `clone https://github.com/ICTU/quality-report.git`
 
 1. Install the HQ Python dependencies:
  
-  - cd backend
-  - pip3 install -r requirements.txt 
+  - `cd backend`
+  - `pip3 install -r requirements.txt`
