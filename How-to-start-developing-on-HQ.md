@@ -11,4 +11,4 @@
     - `pip3 install -r requirements.txt`
 
 1. Run the unit tests (still in the backend folder):
-  - `python3 run_unittest.py`
+    - `python3 run_unittest.py`
