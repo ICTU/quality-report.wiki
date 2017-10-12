@@ -1,3 +1,5 @@
+Bal
+
 1 Make sure you have a Github account (mandatory for ICTU employees, but a good idea for everyone: turn on two-factor authentication).
 
 1 Install [Python](https://www.python.org/) >= 3.6
