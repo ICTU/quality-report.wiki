@@ -19,3 +19,7 @@
     - `cd ../frontend`
     - `npm install`
 
+1. Build the frontend and run the unit tests:
+   - `npm run build`
+   - `npm run test`
+
