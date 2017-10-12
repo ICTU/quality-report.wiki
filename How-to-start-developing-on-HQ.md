@@ -1,4 +1,4 @@
 - Make sure you have a Github account (mandatory for ICTU employees, but a good idea for everyone: turn on two-factor authentication).
-- Install PyCharm
-- In PyCharm: clone https://github.com/ICTU/quality-report.git
- 
+- Install [Python](https://www.python.org/) >= 3.6
+- Recommended: install an IDE, e.g. [PyCharm](https://www.jetbrains.com/pycharm/)
+- Clone HQ: clone https://github.com/ICTU/quality-report.git
