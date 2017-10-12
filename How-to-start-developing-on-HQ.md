@@ -2,13 +2,20 @@
 
 1. Install [Python](https://www.python.org/) >= 3.6
 
+1. Install [Node](https://nodejs.org/en/)
+
 1. Recommended: install an IDE, e.g. [PyCharm](https://www.jetbrains.com/pycharm/)
 
 1. Clone HQ: `clone https://github.com/ICTU/quality-report.git`
 
-1. Install the HQ Python dependencies:
+1. Install the HQ Python (backend) dependencies:
     - `cd backend`
     - `pip3 install -r requirements.txt`
 
-1. Run the unit tests (still in the backend folder):
+1. Run the backend unit tests (still in the backend folder):
     - `python3 run_unittest.py`
+
+1. Install the HQ Javascript (frontend) dependencies:
+    - `cd ../frontend`
+    - `npm install`
+
