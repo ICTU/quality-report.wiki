@@ -1,1 +1,1 @@
-All development should take place on feature branches. Branch naming convention is: `this-is-a-branch-name`.
+All development should take place on feature branches. Branch naming convention is: `this-is-a-branch-name`. Please have someone review your work before merging back to master.
