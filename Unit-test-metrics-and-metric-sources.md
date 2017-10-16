@@ -1,3 +1,5 @@
+_New in release 2.10.0._
+
 To make HQ report on unit tests the project needs to have a unit test report metric source and components need to have a metric source id.
 
 First, create a unit test report, for example:
