@@ -3,9 +3,12 @@ To make HQ report on unit tests the project needs to have a unit test report met
 First, create a unit test report, for example:
 
     UNIT_TEST_REPORT = metric_source.SonarTestReport("http://sonar.base.url:9000/")
+
 or
 
     UNIT_TEST_REPORT = metric_source.JunitTestReport()
+
+Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport`, and `metric_source.UFTTestReport`.
 
 Add the unit test report to the project:
 
@@ -17,7 +20,7 @@ And tell HQ how to find the unit test report for a specific component:
 
     COMPONENT = Component(
         ...
-        metric_source_ids={UNIT_TEST_REPORT: "sonar key or url"})
+        metric_source_ids={UNIT_TEST_REPORT: "url to test report or sonar key"})
 
 Components have the unit test requirement by default. If you have an `Application` that has unit tests, you need to explicitly give it the unit tests requirement:
 
