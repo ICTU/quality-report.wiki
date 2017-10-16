@@ -7,8 +7,8 @@ First, create a unit test report, for example:
 
 Add the unit test report to the project:
 
-`PROJECT = Project("Organization", name="Project", 
-    metric_sources={metric_source.UnitTestReport: UNIT_TEST_REPORT})`
+`PROJECT = Project("Organization", name="Project",  
+metric_sources={metric_source.UnitTestReport: UNIT_TEST_REPORT})`
 
 And tell HQ how to find the unit test report for a specific component:
 
