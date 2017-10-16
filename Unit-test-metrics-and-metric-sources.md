@@ -2,10 +2,7 @@ To make HQ report on unit tests the project needs to have a unit test report met
 
 First, create a unit test report, for example:
 
-`UNIT_TEST_REPORT = metric_source.SonarTestReport('http://sonar.base.url:9000/')`
-
-or:
-
+`UNIT_TEST_REPORT = metric_source.SonarTestReport('http://sonar.base.url:9000/')` or
 `UNIT_TEST_REPORT = metric_source.JunitTestReport()`
 
 Add the unit test report to the project:
