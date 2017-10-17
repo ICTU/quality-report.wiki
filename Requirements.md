@@ -8,4 +8,4 @@ Applications don't have the unit test requirement by default. If you want unit t
         ...
         added_requirements={requirement.UnitTests})
 
-Of course, you'll need to add a metric source for unit tests as well.
+Of course, you'll need to [add a metric source for unit tests](Unit-test-metrics-and-metric-sources) as well.
