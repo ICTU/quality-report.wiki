@@ -24,7 +24,7 @@ And tell HQ how to find the unit test report for a specific component:
         ...
         metric_source_ids={UNIT_TEST_REPORT: "url to test report or sonar key"})
 
-Components have the unit test requirement by default. If you have an `Application` that has unit tests, you need to explicitly give it the unit tests requirement:
+Components have the unit test [[requirement|Requirements]] by default. If you have an `Application` that has unit tests, you need to explicitly give it the unit tests requirement:
 
     APPLICATION = Application(
         ...
