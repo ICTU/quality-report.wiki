@@ -1,4 +1,4 @@
-How does HQ determine what to measure? That is driven by requirements. Domain objects have default requirements. For example, software components have the code quality requirement by default. That means that HQ will try to measure things like source code complexity, duplication, and programming rule violations by default. The Help page of each quality report created by HQ contains an overview of all the domain objects and their default and optional requirements.
+How does HQ determine what to measure? That is driven by requirements. Domain objects have default requirements. For example, software components have the code quality requirement by default. This means that HQ will try to measure things like source code complexity, duplication, and programming rule violations by default. The Help page of each quality report created by HQ contains an overview of all the domain objects and their default and optional requirements.
 
 ### Adding optional requirements
 
@@ -9,3 +9,11 @@ Applications don't have the unit test requirement by default. If you want unit t
         added_requirements={requirement.UnitTests})
 
 Of course, you'll need to [add a metric source for unit tests](Unit-test-metrics-and-metric-sources) as well.
+
+### Removing default requirements
+
+If a default requirement doesn't apply to a domain object, you can remove it:
+
+    COMPONENT = Component(
+       ...
+       removed_requirements={requirement.CodeQuality})
