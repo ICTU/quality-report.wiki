@@ -6,7 +6,7 @@ To use it, create a Bamboo test report:
 
     BAMBOO_TEST_REPORT = metric_source.BambooTestReport()
 
-And add it to the project, either as unit test report:
+And add it to the project, either as [[unit test report|Unit-test-metrics-and-metric-sources]]:
 
     PROJECT = Project(
         ...
