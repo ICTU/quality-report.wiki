@@ -24,4 +24,5 @@ Finally, you need to tell HQ how to find the right plan for each of the applicat
 
     COMPONENT = Component(
         ...
-        metric_source_ids={BAMBOO_TEST_REPORT: "url to Bamboo plan REST API, e.g: http://bamboo/rest/api/latest/result/PLAN/latest"})
+        metric_source_ids={
+            BAMBOO_TEST_REPORT: "url to Bamboo plan REST API, e.g: http://bamboo/rest/api/latest/result/PLAN/latest"})
