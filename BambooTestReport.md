@@ -22,6 +22,6 @@ If added as unit test report, HQ will use Bamboo as source for unit test metrics
 
 Finally, you need to tell HQ how to find the right plan for each of the applications or components that have tests in Bamboo:
 
-COMPONENT = Component(
-    ...
-    metric_source_ids={BAMBOO_TEST_REPORT: "url to Bamboo plan rest API, e.g: http://bamboo/rest/api/latest/result/PLAN/latest"})
+    COMPONENT = Component(
+        ...
+        metric_source_ids={BAMBOO_TEST_REPORT: "url to Bamboo plan REST API, e.g: http://bamboo/rest/api/latest/result/PLAN/latest"})
