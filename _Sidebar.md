@@ -1,2 +1,2 @@
-[[Jenkins|Jenkins]]
-[[Bamboo test report|Bamboo-test-report]]
+* [[Jenkins|Jenkins]]
+* [[Bamboo test report|Bamboo-test-report]]
