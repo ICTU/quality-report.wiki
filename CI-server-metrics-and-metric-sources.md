@@ -1,3 +1,5 @@
+_New in release 2.11.0_
+
 To make HQ report on CI server metrics the project needs to have a CI server metric source and the environment domain objects need to have a metric source id.
 
 First, create a CI server. The only CI server currently supported is Jenkins:
