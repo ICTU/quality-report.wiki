@@ -17,3 +17,5 @@ And finally, tell HQ to use Jenkins as metric source for the environment domain 
     ENVIRONMENT = Environment(
         ...
         metric_source_ids={JENKINS: 'dummy'})
+
+The value of the metric source id is irrelevant, as the CI metrics report on all the jobs in the CI server. 
