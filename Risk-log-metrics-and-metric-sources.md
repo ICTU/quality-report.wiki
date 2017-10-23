@@ -9,7 +9,7 @@ First, create a risk log metric source. The only risk log metric source currentl
         token='<see Trello page on how to find the token>',
         object_id='<see Trello page on how to find the object id>'))
 
-Add the risk log to the project:
+Next, add the risk log to the project:
 
     PROJECT = Project(
         ...
