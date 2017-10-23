@@ -9,7 +9,7 @@ First, create an action log metric source. The only action log metric source cur
         token='<see Trello page on how to find the token>',
         object_id='<see Trello page on how to find the object id>'))
 
-Add the action log to the project:
+Second, add the action log to the project:
 
     PROJECT = Project(
         ...
