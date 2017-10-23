@@ -16,16 +16,13 @@ These steps have to be done once:
 
 Note: the authorization token has no expiration date. You can revoke authorization via the 'Settings' page of your Trello account. 
 
-### Find board(s)
+### Find and configure board(s)
 
 These steps have to be done for every board you want to use.
 
 1. Create a board, if you have not done so before.
 1. Go to https://trello.com/1/members/me/boards?fields=name for a list of names and object ids of your Trello boards. Find the Trello board you want to use and copy its object id.
-
-### Create the Trello metric source in the project definition
-
-Now we have all the required information to create a Trello metric source in the project definition:
+1. Now we have all the required information to create a Trello metric source in the project definition:
 
     TRELLO_RISK_BOARD = metric_source.TrelloRiskBoard(
         appkey='<appkey>',
