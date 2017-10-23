@@ -16,5 +16,5 @@ Add the risk log to the project:
         added_requirements={requirement.TrackRisks},
         metric_sources={metric_source.RiskLog: TRELLO_RISK_LOG})
 
-The risk requirement needs to be added explicitly as it's an optional requirement.
+The risk requirement needs to be added explicitly as it's an optional [[requirement|Requirements]].
  
