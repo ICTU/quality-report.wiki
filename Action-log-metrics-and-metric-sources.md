@@ -16,5 +16,5 @@ Second, add the action log to the project:
         added_requirements={requirement.TrackActions},
         metric_sources={metric_source.RiskLog: TRELLO_RISK_LOG})
 
-The action requirement needs to be added explicitly as it's an optional requirement.
+The action requirement needs to be added explicitly as it's an optional [[requirement|Requirements]].
  
