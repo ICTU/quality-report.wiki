@@ -23,4 +23,4 @@ These steps have to be done for every board you want to use.
 1. Create a board, if you have not done so before.
 1. Go to https://trello.com/1/members/me/boards?fields=name for a list of names and object ids of your Trello boards. Find the Trello board you want to use and copy its object id.
 1. Now we have all the required information to create a Trello metric source in the project definition:  
-   `TRELLO_RISK_BOARD = metric_source.TrelloBoard(appkey='<appkey>', token='<token>', object_id='<object id>'))`  
+   `TRELLO_BOARD = metric_source.TrelloBoard(appkey='<appkey>', token='<token>', object_id='<object id>'))`  
