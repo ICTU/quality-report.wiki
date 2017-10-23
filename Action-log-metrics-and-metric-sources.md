@@ -2,7 +2,7 @@ _New in release 2.12.0_
 
 To make HQ report on the actuality of the action log of a project, the number of over due actions, and the number of stale actions, the project needs to have an action log metric source.
 
-First, create an action log metric source. The only action log metric source currently supported is Trello:
+First, create an action log metric source. The only action log metric source currently supported is [[Trello|Trello]]:
 
     TRELLO_ACTION_LOG = metric_source.TrelloActionBoard(
         appkey='<see Trello page on how to find the appkey>',
