@@ -9,7 +9,7 @@ These steps have to be done once:
 1. Go to https://trello.com/ and register as a user.
 1. Log in and go to https://trello.com/1/appKey/generate to generate your application key.
 1. Copy the application key.
-1. Copy the url `https://trello.com/1/authorize?key=<application-key>&name=ICTU&expiration=never&response_type=token` and replace <application-key> with the application key you just copied. 
+1. Copy the url `https://trello.com/1/authorize?key=<application-key>&name=ICTU&expiration=never&response_type=token` and replace `<application-key>` with the application key you just copied. 
 1. Navigate with your browser to the resulting URL.
 1. Click 'Allow' in the appearing dialog to create an authorization token.
 1. Copy the authorization token. 
