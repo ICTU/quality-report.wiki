@@ -4,7 +4,7 @@ To make HQ report on the actuality of the action log of a project, the number of
 
 First, create an action log metric source. The only action log metric source currently supported is [[Trello|Trello]]:
 
-    TRELLO_ACTION_LOG = metric_source.TrelloActionBoard(
+    TRELLO_ACTION_BOARD = metric_source.TrelloBoard(
         appkey='<see Trello page on how to find the appkey>',
         token='<see Trello page on how to find the token>',
         object_id='<see Trello page on how to find the object id>'))
@@ -14,7 +14,7 @@ Second, add the action log to the project:
     PROJECT = Project(
         ...
         added_requirements={requirement.TrackActions},
-        metric_sources={metric_source.RiskLog: TRELLO_RISK_LOG})
+        metric_sources={metric_source.RiskLog: TRELLO_ACTION_BOARD})
 
 The action requirement needs to be added explicitly as it's an optional [[requirement|Requirements]].
  
