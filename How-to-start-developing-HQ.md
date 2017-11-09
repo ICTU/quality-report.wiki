@@ -13,7 +13,10 @@
     - `pip3 install -r requirements.txt`
 
 1. Run the backend unit tests (still in the backend folder):
-    - `python3 run_unittest.py`
+    - `python3 ./tests/run_unittest.py`
+
+1. Run the integration tests (still in the backend folder):
+    - `python3 ./tests/run_integrationtests.py`
 
 1. Install the HQ Javascript (frontend) dependencies:
     - `cd ../frontend`
