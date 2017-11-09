@@ -6,5 +6,5 @@
 
   `cd docs\examples\your_report_folder`
 
-  `python -m http.server`
+  `python3 -m http.server`
 * Browse your report at http://localhost:8000
