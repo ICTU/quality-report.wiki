@@ -16,6 +16,7 @@
 **Metric sources**
 
 * [[Bamboo test report|Bamboo-test-report]]
+* [[History|History]]
 * [[Jenkins|Jenkins]]
 * [[Trello|Trello]]
 * [[Wekan|Wekan]]
