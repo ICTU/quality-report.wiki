@@ -45,5 +45,5 @@ Or an `Application` or `Component`:
             BUG_TRACKER: "<Jira filter id>",
             TECHNICAL_DEBT_ISSUES: "<Jira filter id>"})
 
-The bug track requirements need to be added explicitly as they are optional [[requirement|Requirements]].
+The bug track requirements need to be added explicitly as they are optional [[requirements|Requirements]].
  
