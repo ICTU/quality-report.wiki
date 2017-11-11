@@ -6,19 +6,20 @@
 
 **Metrics**
 
-* [[Action log metrics and metric sources|Action-log-metrics-and-metric-sources]]
-* [[Bug tracker metrics and metric sources|Bug-tracker-metrics-and-metric-sources]]
-* [[CI server metrics and metric sources|CI-server-metrics-and-metric-sources]]
-* [[Code quality metrics and metric sources|Code-quality-metrics-and-metric-sources]]
-* [[Performance test metrics and metric sources|Performance-test-metrics-and-metric-sources]]
-* [[Risk log metrics and metric sources|Risk-log-metrics-and-metric-sources]]
-* [[Unit test metrics and metric sources|Unit-test-metrics-and-metric-sources]]
+* [[Action log metrics|Action-log-metrics]]
+* [[Bug tracker metrics|Bug-tracker-metrics]]
+* [[CI server metrics|CI-server-metrics]]
+* [[Code quality metrics|Code-quality-metrics]]
+* [[Performance test metrics|Performance-test]]
+* [[Risk log metrics|Risk-log-metrics]]
+* [[Unit test metrics|Unit-test-metrics]]
 
 **Metric sources**
 
 * [[Bamboo test report|Bamboo-test-report]]
 * [[History|History]]
 * [[Jenkins|Jenkins]]
+* [[Jira filter|Jira-filter]]
 * [[Trello|Trello]]
 * [[Wekan|Wekan]]
 
