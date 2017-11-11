@@ -1,12 +1,14 @@
 _New in release 2.14.0_
 
-To make HQ report on number of bugs, security bugs and/or security bugs from static analysis tools, the project needs to have metric sources for each type of bug tracker.
+To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, and/or technical debt issues, the project needs to have metric sources for each type of bug tracker.
 
 First, create a bug tracker metric source. The only bug tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
-    BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="pass")
-    SECURITY_BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="pass")
-    STATIC_SECURITY_ANALYSIS_BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="pass")
+    BUG_TRACKER = metric_source.JiraFilter("http://jira/")
+    SECURITY_BUG_TRACKER = metric_source.JiraFilter("http://jira/")
+    STATIC_SECURITY_ANALYSIS_BUG_TRACKER = metric_source.JiraFilter("http://jira/")
+    OPEN_FINDINGS = metric_source.JiraFilter("http://jira/")
+    TECHNICAL_DEBT_ISSUES = metric_source.JiraFilter("http://jira/")
 
 Second, add the bug tracker(s) to the project:
 
@@ -15,7 +17,9 @@ Second, add the bug tracker(s) to the project:
         metric_sources={
             metric_source.BugTracker: BUG_TRACKER,
             metric_source.SecurityBugTracker: SECURITY_BUG_TRACKER,
-            metric_source.StaticSecurityBugTracker: STATIC_SECURITY_ANALYSIS_BUG_TRACKER})
+            metric_source.StaticSecurityBugTracker: STATIC_SECURITY_ANALYSIS_BUG_TRACKER,
+            metric_source.FindingTracker: OPEN_FINDINGS,
+            metric_source.TechnicalDebtIssues: TECHNICAL_DEBT_ISSUES})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the bug metric to. This can be the `Project`:
 
@@ -23,17 +27,23 @@ And finally, tell HQ which [[domain object|Domain-objects]] to add the bug metri
         ...
         added_requirements={
             requirement.TrackSecurityBugs, 
-            requirement.TrackStaticSecurityBugs},
+            requirement.TrackStaticSecurityBugs,
+            requirement.TrackFindings},
         metric_source_ids={
-            SECURITY_BUG_TRACKER: '<Jira filter id>', 
-            STATIC_SECURITY_ANALYSIS_BUG_TRACKER: '<Jira filter id>'})
+            SECURITY_BUG_TRACKER: "<Jira filter id>", 
+            STATIC_SECURITY_ANALYSIS_BUG_TRACKER: "<Jira filter id>",
+            OPEN_FINDINGS: "<Jira filter id>"})
 
 Or an `Application` or `Component`:
 
     APPLICATION = Application(
         ...
-        added_requirements={requirement.TrackBugs},
-        metric_source_ids={BUG_TRACKER: '<Jira filter id>'})
+        added_requirements={
+             requirement.TrackBugs,
+             requirement.TrackTechnicalDebt},
+        metric_source_ids={
+            BUG_TRACKER: "<Jira filter id>",
+            TECHNICAL_DEBT_ISSUES: "<Jira filter id>"})
 
 The bug track requirements need to be added explicitly as they are optional [[requirement|Requirements]].
  
