@@ -1,4 +1,4 @@
-Trello can be used as metric source for [[action logs|Action-log-metrics-and-metric-sources]] and for [[risk logs|Risk-log-metrics-and-metric-sources]]. 
+Trello can be used as metric source for [[action logs|Action-log-metrics]] and for [[risk logs|Risk-log-metrics]]. 
 
 The information below is based on https://developers.trello.com/docs/get-started.
 
