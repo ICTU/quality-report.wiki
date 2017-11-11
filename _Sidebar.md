@@ -7,6 +7,7 @@
 **Metrics**
 
 * [[Action log metrics and metric sources|Action-log-metrics-and-metric-sources]]
+* [[Bug tracker metrics and metric sources|Bug-tracker-metrics-and-metric-sources]]
 * [[CI server metrics and metric sources|CI-server-metrics-and-metric-sources]]
 * [[Code quality metrics and metric sources|Code-quality-metrics-and-metric-sources]]
 * [[Performance test metrics and metric sources|Performance-test-metrics-and-metric-sources]]
