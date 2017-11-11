@@ -2,7 +2,7 @@ _New in release 2.14.0_
 
 To make HQ report on number of bugs, security bugs and/or security bugs from static analysis tools, the project needs to have metric sources for each type of bug tracker.
 
-First, create a bug tracker metric source. The only bug tracker metric source currently supported is a [[Jira filter|JiraFilter]]:
+First, create a bug tracker metric source. The only bug tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
     BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="pass")
     SECURITY_BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="pass")
