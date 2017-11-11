@@ -1,0 +1,20 @@
+_New in release 2.14.0_
+
+To use a Jira filter as a metric source for [[Bug track metrics|Bug-track-metrics]], first create a filter in Jira and save it. Note the `filter id` in the resulting url, for example: `http://jira/issues/?filter=12345`, you need it below.
+
+Next, create a Jira filter instance and add it to the project:
+
+    JIRA_BUG_TRACKER = metric_source.JiraFilter("http://jira/")
+    PROJECT = Project(
+        ...
+        metric_sources={metrics_source.BugTracker: JIRA_BUG_TRACKER})
+
+If credentials are needed to log into Jira, you can pass them when creating the metric source:
+
+    JIRA_BUG_TRACKER = metric_source.JiraFilter("http://jira/", username="user", password="secret")
+
+Tell HQ which [[domain object|Domain-objects]] to add the bug metric to and which filter to use:
+
+    PROJECT = Project(
+        ...
+        metric_source_ids={JIRA_BUG_TRAKCER: '<filter id>'})
