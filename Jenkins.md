@@ -1,6 +1,6 @@
 _New in release 2.11.0_
 
-To use Jenkins as a metric source for [[CI server metrics|CI-server-metrics-and-metric-sources]], create a Jenkins instance and add it to the project:
+To use Jenkins as a metric source for [[CI server metrics|CI-server-metrics]], create a Jenkins instance and add it to the project:
 
     JENKINS = metric_source.Jenkins("http://jenkins/")
     PROJECT = Project(
