@@ -17,4 +17,4 @@ Tell HQ which [[domain object|Domain-objects]] to add the bug metric to and whic
 
     PROJECT = Project(
         ...
-        metric_source_ids={JIRA_BUG_TRAKCER: '<filter id>'})
+        metric_source_ids={JIRA_BUG_TRACKER: '<filter id>'})
