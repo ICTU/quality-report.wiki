@@ -1,6 +1,6 @@
 _New in release 2.14.0_
 
-To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, and/or technical debt issues, the project needs to have metric sources for each type of bug tracker.
+To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues and/or quality gates (_new in release 2.16.0_), the project needs to have metric sources for each type of bug tracker.
 
 First, create a bug tracker metric source. The only bug tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
@@ -9,6 +9,7 @@ First, create a bug tracker metric source. The only bug tracker metric source cu
     STATIC_SECURITY_ANALYSIS_BUG_TRACKER = metric_source.JiraFilter("http://jira/")
     OPEN_FINDINGS = metric_source.JiraFilter("http://jira/")
     TECHNICAL_DEBT_ISSUES = metric_source.JiraFilter("http://jira/")
+    QUALITY_GATE = metric_source.JiraFilter("http://jira/")
 
 Second, add the bug tracker(s) to the project:
 
@@ -19,7 +20,8 @@ Second, add the bug tracker(s) to the project:
             metric_source.SecurityBugTracker: SECURITY_BUG_TRACKER,
             metric_source.StaticSecurityBugTracker: STATIC_SECURITY_ANALYSIS_BUG_TRACKER,
             metric_source.FindingTracker: OPEN_FINDINGS,
-            metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES})
+            metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES,
+            metric_source.QualityGateTracker: QUALITY_GATE})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the bug metric to. This can be the `Project`:
 
@@ -40,10 +42,12 @@ Or an `Application` or `Component`:
         ...
         added_requirements=[
              requirement.TrackBugs,
-             requirement.TrackTechnicalDebt],
+             requirement.TrackTechnicalDebt,
+             requirement.TrackQualityGate],
         metric_source_ids={
             BUG_TRACKER: "<Jira filter id>",
-            TECHNICAL_DEBT_ISSUES: "<Jira filter id>"})
+            TECHNICAL_DEBT_ISSUES: "<Jira filter id>",
+            QUALITY_GATE: "<Jira filter id>"})
 
 The bug track requirements need to be added explicitly as they are optional [[requirements|Requirements]].
  
