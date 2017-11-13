@@ -19,16 +19,16 @@ Second, add the bug tracker(s) to the project:
             metric_source.SecurityBugTracker: SECURITY_BUG_TRACKER,
             metric_source.StaticSecurityBugTracker: STATIC_SECURITY_ANALYSIS_BUG_TRACKER,
             metric_source.FindingTracker: OPEN_FINDINGS,
-            metric_source.TechnicalDebtIssues: TECHNICAL_DEBT_ISSUES})
+            metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the bug metric to. This can be the `Project`:
 
     PROJECT = Project(
         ...
-        added_requirements={
+        added_requirements=[
             requirement.TrackSecurityBugs, 
             requirement.TrackStaticSecurityBugs,
-            requirement.TrackFindings},
+            requirement.TrackFindings],
         metric_source_ids={
             SECURITY_BUG_TRACKER: "<Jira filter id>", 
             STATIC_SECURITY_ANALYSIS_BUG_TRACKER: "<Jira filter id>",
@@ -38,9 +38,9 @@ Or an `Application` or `Component`:
 
     APPLICATION = Application(
         ...
-        added_requirements={
+        added_requirements=[
              requirement.TrackBugs,
-             requirement.TrackTechnicalDebt},
+             requirement.TrackTechnicalDebt],
         metric_source_ids={
             BUG_TRACKER: "<Jira filter id>",
             TECHNICAL_DEBT_ISSUES: "<Jira filter id>"})
