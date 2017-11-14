@@ -27,4 +27,5 @@
 
 * [[How to start developing HQ|How-to-start-developing-HQ]]
 * [[How to generate an example report|How-to-generate-example-report]]
+* [[How to make a new release]]
 * Our [[branching strategy|Branching-strategy]]
