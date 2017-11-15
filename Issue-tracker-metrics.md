@@ -1,8 +1,8 @@
 _New in release 2.14.0_
 
-To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues and/or quality gates (_new in release 2.16.0_), the project needs to have metric sources for each type of bug tracker.
+To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues and/or quality gates (_new in release 2.16.0_), the project needs to have metric sources for each type of issue tracker.
 
-First, create a bug tracker metric source. The only bug tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
+First, create an issue tracker metric source. The only issue tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
     BUG_TRACKER = metric_source.JiraFilter("http://jira/")
     SECURITY_BUG_TRACKER = metric_source.JiraFilter("http://jira/")
@@ -11,7 +11,7 @@ First, create a bug tracker metric source. The only bug tracker metric source cu
     TECHNICAL_DEBT_ISSUES = metric_source.JiraFilter("http://jira/")
     QUALITY_GATE = metric_source.JiraFilter("http://jira/")
 
-Second, add the bug tracker(s) to the project:
+Second, add the issue tracker(s) to the project:
 
     PROJECT = Project(
         ...
@@ -23,7 +23,7 @@ Second, add the bug tracker(s) to the project:
             metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES,
             metric_source.QualityGateTracker: QUALITY_GATE})
 
-And finally, tell HQ which [[domain object|Domain-objects]] to add the bug metric to. This can be the `Project`:
+And finally, tell HQ which [[domain object|Domain-objects]] to add the issue metric(s) to. This can be the `Project`:
 
     PROJECT = Project(
         ...
@@ -49,5 +49,5 @@ Or an `Application` or `Component`:
             TECHNICAL_DEBT_ISSUES: "<Jira filter id>",
             QUALITY_GATE: "<Jira filter id>"})
 
-The bug track requirements need to be added explicitly as they are optional [[requirements|Requirements]].
+The issue track requirements need to be added explicitly as they are optional [[requirements|Requirements]].
  
