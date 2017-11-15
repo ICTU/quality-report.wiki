@@ -1,5 +1,3 @@
-_New in release 2.14.0_
-
 To use a Jira filter as a metric source for [[issue tracker metrics|Issue-tracker-metrics]], first create a filter in Jira and save it. Note the `filter id` in the resulting url, for example: `http://jira/issues/?filter=12345`, you need it below.
 
 Next, create a Jira filter instance and add it to the project:
