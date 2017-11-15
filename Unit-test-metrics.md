@@ -1,5 +1,3 @@
-_New in release 2.10.0._
-
 To make HQ report on unit tests the project needs to have a unit test report metric source and components need to have a metric source id.
 
 First, create a unit test report, for example:
@@ -10,7 +8,7 @@ or
 
     UNIT_TEST_REPORT = metric_source.JunitTestReport()
 
-Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport`, `metric_source.UFTTestReport`, and (_new in release 2.10.2_) [[Bamboo test report|Bamboo-test-report]] `metric_source.BambooTestReport`.
+Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport`, `metric_source.UFTTestReport`, and [[Bamboo test report|Bamboo-test-report]] `metric_source.BambooTestReport`.
 
 Add the unit test report to the project:
 
