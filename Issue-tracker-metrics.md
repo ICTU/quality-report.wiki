@@ -1,6 +1,6 @@
 _New in release 2.14.0_
 
-To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues and/or quality gates (_new in release 2.16.0_), the project needs to have metric sources for each type of issue tracker.
+To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues, quality gates (_new in release 2.16.0_), ready user story points, and/or manual logical test cases, the project needs to have metric sources for each type of issue tracker.
 
 First, create an issue tracker metric source. The only issue tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
@@ -10,6 +10,8 @@ First, create an issue tracker metric source. The only issue tracker metric sour
     OPEN_FINDINGS = metric_source.JiraFilter("http://jira/")
     TECHNICAL_DEBT_ISSUES = metric_source.JiraFilter("http://jira/")
     QUALITY_GATE = metric_source.JiraFilter("http://jira/")
+    READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/")
+    MANUAL_LOGICAL_TEST_CASE_TRACKER = metric_source.JiraFilter("http://jira/")
 
 Second, add the issue tracker(s) to the project:
 
@@ -21,7 +23,9 @@ Second, add the issue tracker(s) to the project:
             metric_source.StaticSecurityBugTracker: STATIC_SECURITY_ANALYSIS_BUG_TRACKER,
             metric_source.FindingTracker: OPEN_FINDINGS,
             metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES,
-            metric_source.QualityGateTracker: QUALITY_GATE})
+            metric_source.QualityGateTracker: QUALITY_GATE,
+            metric_source.ReadyUserStoryPointsTracker: READY_USER_STORY_POINTS,
+            metric_source.ManualLogicalTestCaseTracker: MANUAL_LOGICAL_TEST_CASE_TRACKER})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the issue metric(s) to. This can be the `Project`:
 
@@ -30,11 +34,15 @@ And finally, tell HQ which [[domain object|Domain-objects]] to add the issue met
         added_requirements=[
             requirement.TrackSecurityBugs, 
             requirement.TrackStaticSecurityBugs,
-            requirement.TrackFindings],
+            requirement.TrackFindings,
+            requirement.TrackReadyUS,
+            requirement.TrackManualLTCs],
         metric_source_ids={
             SECURITY_BUG_TRACKER: "<Jira filter id>", 
             STATIC_SECURITY_ANALYSIS_BUG_TRACKER: "<Jira filter id>",
-            OPEN_FINDINGS: "<Jira filter id>"})
+            OPEN_FINDINGS: "<Jira filter id>",
+            READY_USER_STORY_POINTS: "<Jira filter id>",
+            MANUAL_LOGICAL_TEST_CASE_TRACKER: "<Jira filter id>"})
 
 Or an `Application` or `Component`:
 
