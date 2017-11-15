@@ -1,5 +1,3 @@
-_New in release 2.10.2._
-
 HQ can use the Bamboo API to read test data from Bamboo "plans" (the equivalent of "jobs" in Jenkins). 
 
 To use it, create a Bamboo test report:
