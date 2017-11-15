@@ -8,7 +8,7 @@ or
 
     UNIT_TEST_REPORT = metric_source.JunitTestReport()
 
-Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport`, `metric_source.UFTTestReport`, and [[Bamboo test report|Bamboo-test-report]] `metric_source.BambooTestReport`.
+Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport`, `metric_source.UFTTestReport`, and `metric_source.BambooTestReport` (see [[Bamboo test report|Bamboo-test-report]]).
 
 Add the unit test report to the project:
 
