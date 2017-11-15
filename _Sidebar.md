@@ -7,9 +7,9 @@
 **Metrics**
 
 * [[Action log metrics|Action-log-metrics]]
-* [[Bug tracker metrics|Bug-tracker-metrics]]
 * [[CI server metrics|CI-server-metrics]]
 * [[Code quality metrics|Code-quality-metrics]]
+* [[Issue tracker metrics|Issue-tracker-metrics]]
 * [[Performance test metrics|Performance-test-metrics]]
 * [[Risk log metrics|Risk-log-metrics]]
 * [[Unit test metrics|Unit-test-metrics]]
