@@ -18,7 +18,7 @@ And tell HQ how to find the system test report for a specific application or com
         ...
         metric_source_ids={SYSTEM_TEST_REPORT: "url to test report or sonar key"})
 
-Applications have the system test [[requirement|Requirements]] (called `requirement.ART`, Automated Regression Test, for historical reasons) by default. If you have an `Component` that has system tests, you need to explicitly give it the system tests requirement:
+Applications have the system test [[requirement|Requirements]] (called `requirement.ART`, Automated Regression Test, for historical reasons) by default. If you have a `Component` that has system tests, you need to explicitly give it the system tests requirement:
 
     COMPONENT = Component(
         ...
