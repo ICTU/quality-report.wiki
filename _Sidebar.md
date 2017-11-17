@@ -12,6 +12,7 @@
 * [[Issue tracker metrics|Issue-tracker-metrics]]
 * [[Performance test metrics|Performance-test-metrics]]
 * [[Risk log metrics|Risk-log-metrics]]
+* [[System test metrics|System-test-metrics]]
 * [[Unit test metrics|Unit-test-metrics]]
 
 **Metric sources**
