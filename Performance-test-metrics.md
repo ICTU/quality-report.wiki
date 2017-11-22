@@ -7,7 +7,7 @@ First, create a performance test report, for example for a load test:
 
 For performance endurance and scalability tests you can use `SilkPerformerPerformanceEnduranceTestReport` and `SilkPerformerPerformanceScalabilityTestReport`, respectively.
 
-Other options are `ICTULRKPerformance*Report` and `SpiritSplunkCSVPerformance*TestReport`, but these are organization specific performance reports (HQ will have a plugin mechanism for organization specific metric sources someday, hopefully).
+Other options are `ICTULRKPerformance*Report` and `SpiritSplunkCSVPerformance*TestReport`, but all are organization specific performance reports (HQ will have a plugin mechanism for organization specific metric sources someday, hopefully).
 
 Next, add the performance report(s) to the project:
 
