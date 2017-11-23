@@ -16,3 +16,8 @@ Tell HQ which [[domain object|Domain-objects]] to add the bug metric to and whic
     PROJECT = Project(
         ...
         metric_source_ids={JIRA_BUG_TRACKER: '<filter id>'})
+
+If the Jira filter is used for summing values or counting issues that have a certain field empty, the field name needs to passed when creating the filter:
+
+    MANUAL_LOGICAL_TEST_CASES = metric_source.JiraFilter("http://jira/", field_name="customfield_10010")
+    READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/", field_name="customfield_100011")
