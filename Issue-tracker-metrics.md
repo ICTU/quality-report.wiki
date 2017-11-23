@@ -8,8 +8,8 @@ First, create an issue tracker metric source. The only issue tracker metric sour
     OPEN_FINDINGS = metric_source.JiraFilter("http://jira/")
     TECHNICAL_DEBT_ISSUES = metric_source.JiraFilter("http://jira/")
     QUALITY_GATE = metric_source.JiraFilter("http://jira/")
-    READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/")
-    MANUAL_LOGICAL_TEST_CASE_TRACKER = metric_source.JiraFilter("http://jira/")
+    READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/", field_name="customfield_10002")
+    MANUAL_LOGICAL_TEST_CASE_TRACKER = metric_source.JiraFilter("http://jira/", field_name="customfield_10003")
 
 Second, add the issue tracker(s) to the project:
 
