@@ -16,3 +16,10 @@ To set up a new quality report you need to create a [[project definition|Project
     touch history.json
     cd ..
     docker run --rm -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project/project_definition.py --report report_dir
+
+To view the report, start a webserver:
+
+    cd report_dir && python3 -m http.server
+
+And visit http://localhost:8000 to see the report.
+ 
