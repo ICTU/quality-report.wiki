@@ -8,7 +8,7 @@ How does HQ determine what to measure? [[Domain objects|Domain-objects]] have [[
 
 ## Setting up a quality report
 
-To set up a new quality report you need to create a [[project definition|Project-definition]] and an empty history file and then have HQ create a quality report using that project definition:
+To set up a new quality report you need to create a project definition and an empty history file and then have HQ create a quality report using that project definition:
 
     mkdir project
     cd project
