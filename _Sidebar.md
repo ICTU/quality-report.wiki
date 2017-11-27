@@ -3,6 +3,7 @@
 * [[About HQ|Home]]
 * [[Domain objects|Domain-objects]]
 * [[Requirements|Requirements]]
+* [[Project definition|Project-definition]]
 
 **Metrics**
 
