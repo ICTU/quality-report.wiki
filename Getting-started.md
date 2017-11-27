@@ -3,7 +3,7 @@ To set up a new quality report you need to create a project definition and an em
     mkdir project
     cd project
     curl -O https://raw.githubusercontent.com/ICTU/quality-report/master/docs/examples/simple/project_definition.py 
-    touch history.json
+    curl -O https://raw.githubusercontent.com/ICTU/quality-report/master/docs/examples/simple/history.json
     cd ..
     docker run --rm -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project/project_definition.py --report report_dir
 
