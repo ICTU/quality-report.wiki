@@ -10,9 +10,9 @@ How does HQ determine what to measure? [[Domain objects|Domain-objects]] have [[
 
 To set up a new quality report you need to create a [[project definition|Project-definition]] and an empty history file and then have HQ create a quality report using that project definition:
 
-    mkdir project_definition
-
-Copy the example [[project definition|Project-definition]] 
-    vim project_definition/project_definition (copy from the example project definition) 
+    mkdir project
+    cd project
+    curl https://github.com/ICTU/quality-report/tree/master/docs/examples/simple/project_definition.py -o project_definition.py
     touch history.json
-    docker run --rm -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project_definition.py --report report_dir
+    cd ..
+    docker run --rm -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project/project_definition.py --report report_dir
