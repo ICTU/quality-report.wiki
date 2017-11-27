@@ -4,7 +4,7 @@ A simple project definition with one product may look as follows:
     from hqlib.domain import Project, Application
 
     # Metric sources
-    HISTORY = metric_source.CompactHistory("history/compact-history.json")
+    HISTORY = metric_source.CompactHistory("history/history.json")
     SONAR = metric_source.Sonar("https://sonarcloud.io/")
 
     # The project
