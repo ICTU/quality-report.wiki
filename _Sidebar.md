@@ -1,6 +1,7 @@
 **General**
 
 * [[About HQ|Home]]
+* [[Getting started|Getting-started]]
 * [[Domain objects|Domain-objects]]
 * [[Requirements|Requirements]]
 
