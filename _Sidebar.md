@@ -7,6 +7,8 @@
 
 **Metrics**
 
+* [[Metric options|Metric-options]]
+
 * [[Action log metrics|Action-log-metrics]]
 * [[CI server metrics|CI-server-metrics]]
 * [[Code quality metrics|Code-quality-metrics]]
