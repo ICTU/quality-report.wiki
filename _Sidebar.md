@@ -4,10 +4,9 @@
 * [[Getting started|Getting-started]]
 * [[Domain objects|Domain-objects]]
 * [[Requirements|Requirements]]
+* [[Metric options|Metric-options]]
 
 **Metrics**
-
-* [[Metric options|Metric-options]]
 
 * [[Action log metrics|Action-log-metrics]]
 * [[CI server metrics|CI-server-metrics]]
