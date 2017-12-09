@@ -23,6 +23,7 @@
 * [[History|History]]
 * [[Jenkins|Jenkins]]
 * [[Jira filter|Jira-filter]]
+* [[Robot Framework test report|Robot-Framework-test-report]]
 * [[Trello|Trello]]
 * [[Wekan|Wekan]]
 
