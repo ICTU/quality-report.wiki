@@ -1,7 +1,7 @@
 **General**
 
 * [[About HQ|Home]]
-* [[Getting started|Getting-started]]
+* [[Getting started]]
 * [[Domain objects|Domain-objects]]
 * [[Requirements|Requirements]]
 * [[Metric options|Metric-options]]
