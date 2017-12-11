@@ -26,3 +26,4 @@
    - `npm run build`
    - `npm run test`
 
+If you are developing on Windows, running the unit test will not work! You can overcome this by using Windows Subsystem for Linux. Please, see [[How to run frontend unit tests on Windows 10]]
