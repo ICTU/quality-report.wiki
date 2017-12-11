@@ -7,13 +7,9 @@
     `curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -`
 
     `sudo apt-get install -y nodejs`
-1. Check that your npm version is the same on your Windows prompt and at your Linux prompt:
+1. Check that your npm version is the same on your Windows prompt and at your Linux prompt: `npm --version`
 
-    `npm --version`
-
-1. Now, your WLS is ready. Exit the Linux command prompt:
-
-    `exit`
+1. Now, your WLS is ready. Exit the Linux command prompt: `exit`
 
 1. In order to run npm commands in WLS, you need to wrap them with `Bash` command. For example, steps 9 and 10 of [[How to start developing HQ]] should look like this:
 
