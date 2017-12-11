@@ -2,9 +2,9 @@
 
 * [[About HQ|Home]]
 * [[Getting started]]
-* [[Domain objects|Domain-objects]]
-* [[Requirements|Requirements]]
-* [[Metric options|Metric-options]]
+* [[Domain objects]]
+* [[Requirements]]
+* [[Metric options]]
 
 **Metrics**
 
