@@ -19,17 +19,17 @@
 
 **Metric sources**
 
-* [[Bamboo test report|Bamboo-test-report]]
-* [[History|History]]
-* [[Jenkins|Jenkins]]
-* [[Jira filter|Jira-filter]]
-* [[Robot Framework test report|Robot-Framework-test-report]]
-* [[Trello|Trello]]
-* [[Wekan|Wekan]]
+* [[Bamboo test report]]
+* [[History]]
+* [[Jenkins]]
+* [[Jira filter]]
+* [[Robot Framework test report]]
+* [[Trello]]
+* [[Wekan]]
 
 **Contributing**
 
-* [[How to start developing HQ|How-to-start-developing-HQ]]
-* [[How to generate an example report|How-to-generate-example-report]]
+* [[How to start developing HQ]]
+* [[How to generate an example report]]
 * [[How to make a new release]]
 * [[Our branching strategy|Branching-strategy]]
