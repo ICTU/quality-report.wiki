@@ -8,14 +8,14 @@
 
 **Metrics**
 
-* [[Action log metrics|Action-log-metrics]]
-* [[CI server metrics|CI-server-metrics]]
-* [[Code quality metrics|Code-quality-metrics]]
-* [[Issue tracker metrics|Issue-tracker-metrics]]
-* [[Performance test metrics|Performance-test-metrics]]
-* [[Risk log metrics|Risk-log-metrics]]
-* [[System test metrics|System-test-metrics]]
-* [[Unit test metrics|Unit-test-metrics]]
+* [[Action log metrics]]
+* [[CI server metrics]]
+* [[Code quality metrics]]
+* [[Issue tracker metrics]]
+* [[Performance test metrics]]
+* [[Risk log metrics]]
+* [[System test metrics]]
+* [[Unit test metrics]]
 
 **Metric sources**
 
