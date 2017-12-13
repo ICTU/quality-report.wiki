@@ -24,6 +24,7 @@ Second, add the issue tracker(s) to the project:
             metric_source.TechnicalDebtTracker: TECHNICAL_DEBT_ISSUES,
             metric_source.QualityGateTracker: QUALITY_GATE,
             metric_source.ReadyUserStoryPointsTracker: READY_USER_STORY_POINTS,
+            metric_source.UserStoriesInProgressTracker: USER_STORIES_IN_PROGRESS_TRACKER,
             metric_source.ManualLogicalTestCaseTracker: MANUAL_LOGICAL_TEST_CASE_TRACKER})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the issue metric(s) to. This can be the `Project`:
@@ -39,6 +40,7 @@ And finally, tell HQ which [[domain object|Domain-objects]] to add the issue met
         metric_source_ids={
             SECURITY_BUG_TRACKER: "<Jira filter id>", 
             STATIC_SECURITY_ANALYSIS_BUG_TRACKER: "<Jira filter id>",
+            USER_STORIES_IN_PROGRESS_TRACKER: "<Jira filter id>",
             OPEN_FINDINGS: "<Jira filter id>",
             READY_USER_STORY_POINTS: "<Jira filter id>",
             MANUAL_LOGICAL_TEST_CASE_TRACKER: "<Jira filter id>"})
