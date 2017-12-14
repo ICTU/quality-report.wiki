@@ -33,3 +33,4 @@
 * [[How to generate an example report]]
 * [[How to make a new release]]
 * [[Our branching strategy|Branching-strategy]]
+* [[Our definition of done|Definition-of-done]]
