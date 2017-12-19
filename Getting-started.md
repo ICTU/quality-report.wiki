@@ -17,4 +17,4 @@ And visit http://localhost:8000 to see the report.
 
 To configure a proxy, you can pass these parameters to docker run:
 
-    docker run --rm --net=host -e "no_proxy=domain" -e "http_proxy=http://proxy.domain:port" -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project/project_definition.py --report report_dir
+    docker run --rm --net=host -e "no_proxy=<domain>" -e "http_proxy=http://<proxy.domain>:<port>" -u `id -u`:`id -g` -v /etc/localtime:/etc/localtime:ro -v `pwd`:/work -w /work ictu/quality-report --project project/project_definition.py --report report_dir
