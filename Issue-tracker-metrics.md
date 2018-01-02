@@ -11,6 +11,7 @@ First, create an issue tracker metric source. The only issue tracker metric sour
     READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/", field_name="customfield_10002")
     MANUAL_LOGICAL_TEST_CASE_TRACKER = metric_source.JiraFilter("http://jira/", field_name="customfield_10003")
     USER_STORIES_IN_PROGRESS_TRACKER = metric_source.JiraFilter('https://jira.myorg.nl/jira')
+    USER_STORIES_DURATION_TRACKER =  metric_source.JiraFilter('https://jira.myorg.nl/jira')
 
 Second, add the issue tracker(s) to the project:
 
@@ -25,6 +26,7 @@ Second, add the issue tracker(s) to the project:
             metric_source.QualityGateTracker: QUALITY_GATE,
             metric_source.ReadyUserStoryPointsTracker: READY_USER_STORY_POINTS,
             metric_source.UserStoriesInProgressTracker: USER_STORIES_IN_PROGRESS_TRACKER,
+            metric_source.UserStoriesDurationTracker: USER_STORIES_DURATION_TRACKER,
             metric_source.ManualLogicalTestCaseTracker: MANUAL_LOGICAL_TEST_CASE_TRACKER})
 
 And finally, tell HQ which [[domain object|Domain-objects]] to add the issue metric(s) to. This can be the `Project`:
@@ -41,6 +43,7 @@ And finally, tell HQ which [[domain object|Domain-objects]] to add the issue met
             SECURITY_BUG_TRACKER: "<Jira filter id>", 
             STATIC_SECURITY_ANALYSIS_BUG_TRACKER: "<Jira filter id>",
             USER_STORIES_IN_PROGRESS_TRACKER: "<Jira filter id>",
+            USER_STORIES_DURATION_TRACKER: "<Jira filter id>",
             OPEN_FINDINGS: "<Jira filter id>",
             READY_USER_STORY_POINTS: "<Jira filter id>",
             MANUAL_LOGICAL_TEST_CASE_TRACKER: "<Jira filter id>"})
