@@ -2,7 +2,7 @@ How does HQ determine what to measure? That is driven by requirements. Domain ob
 
 ### Adding optional requirements
 
-Applications don't have the unit test requirement by default. If you want [[unit test metrics|Unit-test-metrics-and-metric-sources]] to be reported for an application, add the unit test requirement like this:
+Applications don't have the unit test requirement by default. If you want [[unit test metrics|Unit-test-metrics]] to be reported for an application, add the unit test requirement like this:
 
     APPLICATION = Application(
         ...
