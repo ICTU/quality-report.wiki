@@ -1,0 +1,13 @@
+To add a process [[domain object|Domain-objects]] to the project, create it:
+
+    PROCESS = Process(name="Scrum", short_name="SC")
+
+And add it to the project:
+
+    PROJECT.add_process(PROCESS)
+
+As the process domain object doesn't have any [[requirements|Requirements]] by default, you need to add them:
+
+    PROCESS = Process(
+        name="Scrum", short_name="SC",
+        added_requirements=[requirement.TrackActions, requirement.TrackRisks])
