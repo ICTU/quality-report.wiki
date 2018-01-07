@@ -9,5 +9,5 @@ And add it to the project:
 As the process domain object doesn't have any [[requirements|Requirements]] by default, you need to add them:
 
     PROCESS = Process(
-        name="Scrum", short_name="SC",
+        name="Project management", short_name="PM",
         added_requirements=[requirement.TrackActions, requirement.TrackRisks])
