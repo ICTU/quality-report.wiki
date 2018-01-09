@@ -1,4 +1,4 @@
-To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues, quality gates, ready user story points (_new in release 2.18.0_), and/or manual logical test cases (_new in release 2.18.0_), the project needs to have metric sources for each type of issue tracker.
+To make HQ report on number of bugs, security bugs, security bugs from static analysis tools, open findings, technical debt issues, quality gates, ready user story points, and/or manual logical test cases, the project needs to have metric sources for each type of issue tracker.
 
 First, create an issue tracker metric source. The only issue tracker metric source currently supported is a [[Jira filter|Jira-filter]]:
 
