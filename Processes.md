@@ -15,16 +15,16 @@ As the process domain object doesn't have any [[requirements|Requirements]] by d
 The optional requirements of processes are:
 * [[Track actions|Action-log-metrics]]
 * [[Track risks|Risk-log-metrics]]
-* TrackBugs
-* TrackSecurityBugs
-* TrackStaticSecurityBugs
+* [[Track bugs|Issue-tracker-metrics]]
+* [[Track security bugs|Issue-tracker-metrics]]
+* [[Track static security bugs|Issue-tracker-metrics]]
 * TrackSecurityTestDate
-* TrackQualityGate
-* TrackFindings
-* TrackTechnicalDebt
+* [[Track quality gate|Issue-tracker-metrics]]
+* [[Track findings|Issue-tracker-metrics]]
+* [[Track technical debt|Issue-tracker-metrics]]
 * UserStoriesAndLTCs
-* TrackReadyUS
-* TrackSecurityAndPerformanceRisks
-* TrackUserStoriesInProgress
-* TrackDurationOfUserStories,
-* TrackManualLTCs
+* [[Track ready user stories|Issue-tracker-metrics]]
+* [[Track security and performance risks|Issue-tracker-metrics]]
+* [[Track user stories in progress|Issue-tracker-metrics]]
+* [[Track duration of user stories|Issue-tracker-metrics]]
+* [[Track manual logical test cases|Issue -tracker-metrics]]
