@@ -11,3 +11,20 @@ As the process domain object doesn't have any [[requirements|Requirements]] by d
     PROCESS = Process(
         name="Project management", short_name="PM",
         added_requirements=[requirement.TrackActions, requirement.TrackRisks])
+
+The optional requirements of processes are:
+* TrackActions
+* TrackRisks
+* TrackBugs
+* TrackSecurityBugs
+* TrackStaticSecurityBugs
+* TrackSecurityTestDate
+* TrackQualityGate
+* TrackFindings
+* TrackTechnicalDebt
+* UserStoriesAndLTCs
+* TrackReadyUS
+* TrackSecurityAndPerformanceRisks
+* TrackUserStoriesInProgress
+* TrackDurationOfUserStories,
+* TrackManualLTCs
