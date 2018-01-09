@@ -27,4 +27,4 @@ The optional requirements of processes are:
 * [[Track security and performance risks|Issue-tracker-metrics]]
 * [[Track user stories in progress|Issue-tracker-metrics]]
 * [[Track duration of user stories|Issue-tracker-metrics]]
-* [[Track manual logical test cases|Issue -tracker-metrics]]
+* [[Track manual logical test cases|Issue-tracker-metrics]]
