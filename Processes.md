@@ -13,7 +13,7 @@ As the process domain object doesn't have any [[requirements|Requirements]] by d
         added_requirements=[requirement.TrackActions, requirement.TrackRisks])
 
 The optional requirements of processes are:
-* [[Track actions|Track-actions]]
+* [[Track actions|Action-log-metrics]]
 * TrackRisks
 * TrackBugs
 * TrackSecurityBugs
