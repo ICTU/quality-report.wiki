@@ -28,3 +28,14 @@ The optional requirements of processes are:
 * [[Track user stories in progress|Issue-tracker-metrics]]
 * [[Track duration of user stories|Issue-tracker-metrics]]
 * [[Track manual logical test cases|Issue-tracker-metrics]]
+
+Instead of the general process domain object, you can also use one of the process subclasses: `ProjectManagement`, `IssueManagement`, and `Scrum`. These process subclasses have the following default and optional requirements:
+* Project management
+  * default requirements: [[Track actions|Action-log-metrics]] and [[Track risks|Risk-log-metrics]]
+  * optional requirements:TrackSecurityTestDate
+* Issue management
+  * default requirements: [[Track bugs|Issue-tracker-metrics]]
+  * optional requirements: [[Track security bugs|Issue-tracker-metrics]], [[Track static security bugs|Issue-tracker-metrics]], [[Track findings|Issue-tracker-metrics]], and [[Track technical debt|Issue-tracker-metrics]]
+* Scrum: 
+  * default requirements: UserStoriesAndLTCs, [[Track ready user stories|Issue-tracker-metrics]], [[Track security and performance risks|Issue-tracker-metrics]], and [[Track manual logical test cases|Issue-tracker-metrics]]
+  * optional requirements: [[Track user stories in progress|Issue-tracker-metrics]] and [[Track duration of user stories|Issue-tracker-metrics]]
