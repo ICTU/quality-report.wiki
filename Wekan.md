@@ -18,3 +18,9 @@ These steps have to be done for every board you want to use.
 1. Add the Wekan board to the project and pass the board id as metric source id:  
    `PROJECT = Project(..., metric_sources={metric_source.ActionLog: WEKAN_BOARD}, metric_source_ids={WEKAN_BOARD: "<board id>", added_requirements={requirement.TrackActions})`
 
+### Ignoring lists
+
+To ignore specific lists, for example because they contain completed actions, add the list names as follows:
+
+    WEKAN_BOARD = metric_source.WekanBoard(
+        url="<url>", username="<username>", password="<password>", lists_to_ignore=["Done", "Waiting"])
