@@ -16,6 +16,7 @@
 * [[Performance test metrics]]
 * [[Risk log metrics]]
 * [[System test metrics]]
+* [[System test coverage metrics]]
 * [[Unit test metrics]]
 
 **Metric sources**
