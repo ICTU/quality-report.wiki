@@ -1,4 +1,4 @@
-To make HQ report on system test coverage the project needs to have a system test coverage report metric source and application or components need to have a metric source id.
+To make HQ report on system test coverage the project needs to have a system test coverage report metric source and applications or components need to have a metric source id.
 
 First, create a system test coverage report, for example:
 
@@ -10,7 +10,7 @@ Add the system test coverage report to the project:
 
     PROJECT = Project(
         ...
-        metric_sources={metric_source.Coverage: SYSTEM_TEST_COVERAGE_REPORT})
+        metric_sources={metric_source.CoverageReport: SYSTEM_TEST_COVERAGE_REPORT})
 
 And tell HQ how to find the system test coverage report for a specific application or component:
 
