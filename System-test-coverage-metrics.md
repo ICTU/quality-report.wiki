@@ -10,7 +10,7 @@ Add the system test coverage report to the project:
 
     PROJECT = Project(
         ...
-        metric_sources={metric_source.CoverageReport: SYSTEM_TEST_COVERAGE_REPORT})
+        metric_sources={metric_source.ARTCoverageReport: SYSTEM_TEST_COVERAGE_REPORT})
 
 And tell HQ how to find the system test coverage report for a specific application or component:
 
