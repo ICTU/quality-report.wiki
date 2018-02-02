@@ -12,7 +12,7 @@ Add the unit test coverage report to the project:
 
     PROJECT = Project(
         ...
-        metric_sources={metric_source.CoverageReport: UNIT_TEST_COVERAGE_REPORT})
+        metric_sources={metric_source.UnittestCoverageReport: UNIT_TEST_COVERAGE_REPORT})
 
 And tell HQ how to find the unit test coverage report for a specific component or application:
 
