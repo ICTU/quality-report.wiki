@@ -26,6 +26,8 @@ To accept a deviation as technical debt, add a `TechnicalDebtTarget` to the metr
 
 This will accept values between 60% and 80% (the default target) as technical debt and color the metric grey in the report. As soon as the value meets the target of 80%, the metric will become green. If the actual coverage drops below 60%, the metric will be red in the report.
 
+### Pay back technical debt
+
 To capture a plan for paying back the technical debt, you can use the `DynamicTechnicalDebtTarget` class:
 
     PRODUCT = Product(
