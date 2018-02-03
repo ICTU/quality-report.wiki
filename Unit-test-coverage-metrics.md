@@ -1,5 +1,3 @@
-_Starting from HQ release 2.39.0:_
-
 To make HQ report on unit test coverage the project needs to have a unit test coverage report metric source and components or applications need to have a metric source id.
 
 First, create a unit test coverage report, for example:
