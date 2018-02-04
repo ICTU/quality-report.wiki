@@ -1,6 +1,6 @@
-HQ currently only supports SonarQube as metric source for code quality metrics.
+HQ currently only supports [[SonarQube]] as metric source for code quality metrics.
 
-First, create a Sonar metric source and add it to the project:
+First, create a SonarQube metric source and add it to the project:
 
     SONAR = metric_source.Sonar("http://sonar:9000/")
     PROJECT = Project(
