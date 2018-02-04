@@ -1,8 +1,8 @@
 To make HQ report on unit tests the project needs to have a unit test report metric source and components need to have a metric source id.
 
-First, create a unit test report, for example:
+First, create a unit test report metric source, for example:
 
-    UNIT_TEST_REPORT = metric_source.SonarTestReport("http://sonar.base.url:9000/")
+    UNIT_TEST_REPORT = metric_source.Sonar("http://sonar.base.url:9000/")
 
 or
 
