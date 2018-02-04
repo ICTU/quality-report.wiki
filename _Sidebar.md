@@ -27,6 +27,7 @@
 * [[Jenkins]]
 * [[Jira filter]]
 * [[Robot Framework test report]]
+* [[SonarQube]]
 * [[Trello]]
 * [[Wekan]]
 
