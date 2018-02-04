@@ -2,7 +2,7 @@ To make HQ report on unit test coverage the project needs to have a unit test co
 
 First, create a unit test coverage report, for example:
 
-    UNIT_TEST_COVERAGE_REPORT = metric_source.SonarCoverageReport("sonar url")
+    UNIT_TEST_COVERAGE_REPORT = metric_source.Sonar("sonar url")
 
 Other options are: `metric_source.NCover` and `metric_source.JaCoCo`.
 
