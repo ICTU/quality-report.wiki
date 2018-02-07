@@ -26,4 +26,7 @@
    - `npm run build`
    - `npm run test`
 
+1. To run frontend unit tests continuously, while developing, run:
+   - `npm run watch`
+
 If you are developing on Windows, running frontend unit test will not work! You can overcome this by using the Windows Subsystem for Linux, see [[How to run frontend unit tests on Windows 10]].
