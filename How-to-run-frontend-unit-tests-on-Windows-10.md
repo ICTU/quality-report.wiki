@@ -18,3 +18,6 @@
     - `bash -c "npm run build"`
     - `bash -c "npm run test"`
 
+1. Analogously, for continuous frontend unit testing, run:
+
+    - `bash -c "npm run watch"`
