@@ -3,7 +3,7 @@ To use Jenkins as a metric source for [[CI server metrics|CI-server-metrics]], c
     JENKINS = metric_source.Jenkins("http://jenkins/")
     PROJECT = Project(
         ...
-        metric_sources={metrics_source.CIServer: JENKINS})
+        metric_sources={metric_source.CIServer: JENKINS})
 
 If credentials are needed to log into Jenkins, you can pass them when creating the metric source:
 
