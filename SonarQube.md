@@ -20,3 +20,8 @@ And finally, for each component and application, tell HQ which key to use:
     COMPONENT = Component(
         ...
         metric_source_ids={SONAR: "key of component in Sonar"})
+
+
+If you are using Sonar 6.7 (or later) with Branch Analysis plug-in, and you registered your component with the branch name included in the key, in the form of `<name-space>:<component>:<branch>`, you should add a colon after the branch name in order the whole string to be considered as a component key. For example:
+
+    outer-name-space:real-world-component:bug-123-fix-the-pipe:
