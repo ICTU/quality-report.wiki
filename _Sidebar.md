@@ -19,6 +19,7 @@
 * [[System test coverage metrics]]
 * [[Unit test metrics]]
 * [[Unit test coverage metrics]]
+* [[Version control system metrics]]
 
 **Metric sources**
 
