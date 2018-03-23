@@ -23,6 +23,7 @@
 **Metric sources**
 
 * [[Bamboo test report]]
+* [[Git]]
 * [[History]]
 * [[Jenkins]]
 * [[Jira filter]]
