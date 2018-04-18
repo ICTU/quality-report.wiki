@@ -10,6 +10,7 @@
 **Metrics**
 
 * [[Action log metrics]]
+* [[Aggregated test coverage metrics]]
 * [[CI server metrics]]
 * [[Code quality metrics]]
 * [[Issue tracker metrics]]
