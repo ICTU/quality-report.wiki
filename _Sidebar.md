@@ -15,6 +15,7 @@
 * [[Code quality metrics]]
 * [[Issue tracker metrics]]
 * [[Performance test metrics]]
+* [[Prediction metrics]]
 * [[Risk log metrics]]
 * [[System test metrics]]
 * [[System test coverage metrics]]
