@@ -14,6 +14,6 @@ And finally, tell HQ to use Git as metric source for the application or componen
 
     APPLICATION = Application(
         ...
-        metric_source_ids={Git: '.'})
+        metric_source_ids={GIT: '.'})
 
 The value of the metric source id is the path to check.
