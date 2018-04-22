@@ -6,4 +6,4 @@ In the software domain, HQ distinguishes the following domain objects: [[require
 
 ### Measurement domain
 
-In the measurement domain, HQ uses the following domain objects: metric, metric source, target values, and measurable objects. All domain objects in the software domain are measurable objects. 
+In the measurement domain, HQ uses the following domain objects: metric, [[metric source|Metric sources]], target values, and measurable objects. All domain objects in the software domain are measurable objects. 
