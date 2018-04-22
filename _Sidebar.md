@@ -3,8 +3,9 @@
 * [[About HQ|Home]]
 * [[Getting started]]
 * [[Domain objects]]
-  * [[Requirements]]
+  * [[Metric sources]]
   * [[Processes]]
+  * [[Requirements]]
 * [[Metric options]]
 
 **Metrics**
