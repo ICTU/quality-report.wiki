@@ -10,7 +10,7 @@ And add it to the project, either as [[unit test report|Unit-test-metrics]]:
         ...
         metric_sources={metric_source.UnitTestReport: JENKINS_TEST_REPORT})
 
-Or as system test report:
+Or as [[system test report|System test metrics]]:
 
     PROJECT = Project(
         ...
