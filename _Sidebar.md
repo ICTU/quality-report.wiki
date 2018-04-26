@@ -30,6 +30,7 @@
 * [[Git]]
 * [[History]]
 * [[Jenkins]]
+* [[Jenkins test report]]
 * [[Jira filter]]
 * [[Robot Framework test report]]
 * [[SonarQube]]
