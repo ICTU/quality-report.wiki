@@ -8,7 +8,7 @@ or
 
     UNIT_TEST_REPORT = metric_source.JunitTestReport()
 
-Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport` (see [[Jenkins test report]], `metric_source.UFTTestReport`, `metric_source.BambooTestReport` (see [[Bamboo test report|Bamboo-test-report]]), and `metric_source.RobotFrameworkTestReport` (see [[Robot Framework test report|Robot-Framework-test-report]]).
+Other options are: `metric_source.TestNGTestReport`, `metric_source.JenkinsTestReport` (see [[Jenkins test report]]), `metric_source.UFTTestReport`, `metric_source.BambooTestReport` (see [[Bamboo test report|Bamboo-test-report]]), and `metric_source.RobotFrameworkTestReport` (see [[Robot Framework test report|Robot-Framework-test-report]]).
 
 Add the unit test report to the project:
 
