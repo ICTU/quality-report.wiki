@@ -45,3 +45,5 @@ If you're using build pipelines, specify which branch to use as follows:
         ...
         metric_source_ids={
             JENKINS_TEST_REPORT: "component-pipeline/job/master"})
+
+Regular expressions for build pipeline jobs are not supported.
