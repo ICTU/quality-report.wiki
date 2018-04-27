@@ -32,10 +32,16 @@ If multiple test reports need to be combined, use a list:
         metric_source_ids={
             JENKINS_TEST_REPORT: ["job1", "job2"]})
 
+It's also possible to use regular expressions to combine multiple test reports:
+
+    COMPONENT = Component(
+        ...
+        metric_source_ids={
+            JENKINS_TEST_REPORT: "test_job.*"})
+
 If you're using build pipelines, specify which branch to use as follows:
 
     COMPONENT = Component(
         ...
         metric_source_ids={
             JENKINS_TEST_REPORT: "component-pipeline/job/master"})
-
