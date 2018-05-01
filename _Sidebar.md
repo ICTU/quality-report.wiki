@@ -15,6 +15,7 @@
 * [[CI server metrics]]
 * [[Code quality metrics]]
 * [[Issue tracker metrics]]
+* [[OWASP dependency check metrics]]
 * [[Performance test metrics]]
 * [[Prediction metrics]]
 * [[Risk log metrics]]
