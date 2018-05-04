@@ -7,6 +7,7 @@
   * [[Processes]]
   * [[Requirements]]
 * [[Metric options]]
+* [[Logging]]
 
 **Metrics**
 
