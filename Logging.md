@@ -1,0 +1,1 @@
+When HQ runs it prints logging on stdout. You can determine the log level using the `--log` command line option. Run `quality_report.py --help` to see the possible log levels.
