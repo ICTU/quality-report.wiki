@@ -11,9 +11,11 @@ First, create an issue tracker metric source. The only issue tracker metric sour
     READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/", field_name="customfield_10002")
     MANUAL_LOGICAL_TEST_CASE_TRACKER = metric_source.JiraFilter("http://jira/", field_name="customfield_10003")
     USER_STORIES_IN_PROGRESS_TRACKER = metric_source.JiraFilter('https://jira.myorg.nl/jira')
-    USER_STORIES_DURATION_TRACKER =  metric_source.JiraFilter('https://jira.myorg.nl/jira')
+    USER_STORIES_DURATION_TRACKER = metric_source.JiraFilter('https://jira.myorg.nl/jira')
 
-Second, add the issue tracker(s) to the project:
+Second, the metric source reads a filter in Jira that you need to create. 
+
+Third, add the issue tracker(s) to the project:
 
     PROJECT = Project(
         ...
@@ -62,4 +64,3 @@ Or an `Application` or `Component`:
             QUALITY_GATE: "<Jira filter id>"})
 
 The issue track requirements need to be added explicitly as they are optional [[requirements|Requirements]].
- 
