@@ -13,7 +13,9 @@ First, create an issue tracker metric source. The only issue tracker metric sour
     USER_STORIES_IN_PROGRESS_TRACKER = metric_source.JiraFilter('https://jira.myorg.nl/jira')
     USER_STORIES_DURATION_TRACKER = metric_source.JiraFilter('https://jira.myorg.nl/jira')
 
-Second, the metric source reads a filter in Jira that you need to create. 
+Second, the metric source reads a filter in Jira that you need to create. For example, for the ready user story points tracker, the query could look as follows: 
+
+    project = "<project nam>" AND type = Story AND status in (Open, Reopened) AND ("Story Points" is not EMPTY) AND (Sprint in futureSprints() OR Sprint is EMPTY)
 
 Third, add the issue tracker(s) to the project:
 
