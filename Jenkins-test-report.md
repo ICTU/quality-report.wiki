@@ -39,7 +39,7 @@ Because the job names are interpreted as regular expressions, the previous list 
         metric_source_ids={
             JENKINS_TEST_REPORT: "testjob[123]"})
 
-To prevent HQ from matching too many jobs use the `$`-symbol to indicate the end of the job name: `testjob` matches `testjob` and `testjob-version2`, but `testjob$` only matches `testjob`.
+To prevent HQ from matching too many jobs use the `$`-symbol to indicate the end of the job name: `testjob` will match both `testjob` and `testjob-version2`, but `testjob$` only matches `testjob`.
 
 If you're using build pipelines, specify which branch to use as follows:
 
