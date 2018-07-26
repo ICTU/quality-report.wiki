@@ -17,3 +17,26 @@ And finally, tell HQ to use Git as metric source for the application or componen
         metric_source_ids={GIT: '.'})
 
 The value of the metric source id is the path to check.
+
+Above configuration will make HQ check the repository for branches that haven't been merged with the master (Git) or trunk (Subversion). To ignore certain branches, you can either pass a list of branches to ignore:
+
+    COMPONENT = Component(
+        ...
+        metric_source_ids={SUBVERSION: "http://svn.my.org/path/to/component"},
+        metric_options={
+            metric.UnmergedBranches: dict(branches_to_ignore=["old-branch-we-want-to-keep", "spike"])})
+
+Or pass a regular expression:
+
+    COMPONENT = Component(
+        ...
+        metric_source_ids={GIT: 'src'},
+        metric_options={
+            metric.UnmergedBranches: dict(branches_to_ignore_re='origin/shelve-.*')})
+
+As for other metrics, it's possible to change the default target values. For example, if you have a team that always has two branches (master and develop) and two developers that work on max two branches each, you could set the low_target to 6 and the target to 4:
+
+    COMPONENT = Component(
+        ...
+        metric_options={
+            metric.UnmergedBranches: dict(target=4, low_target=6)})
