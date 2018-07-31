@@ -2,7 +2,7 @@
 
 * [[About HQ|Home]]
 * [[Getting started]]
-* [[Run Demo HQ report]]
+* [[Run demo HQ report]]
 * [[Domain objects]]
   * [[Metric sources]]
   * [[Processes]]
