@@ -12,16 +12,16 @@ That will say that detailed information in the report will show a table with two
 
 ### URLs
 
-Usually, the first column of the detail table contains links, that can provide detailed information about particular issues. The concrete metric should override `def extra_info_urls() -> List` of a Metric class to provide a list of items, containing the links and other relevant data.
+Usually, the first column of the detail table contains links, that can provide detailed information about particular issues. The concrete metric should override `def extra_info_rows() -> List` of a Metric class to provide a list of items, containing the links and other relevant data.
 
 It should have the following form:
 
->     def extra_info_urls(self) -> list(<item_structure>):
+>     def extra_info_rows(self) -> list(<item_structure>):
 >         return self._metric_source.<metric_source_function_providing_items>()
 
 In the concrete case for FailingCIJobs metric it looks like this:
 
->     def extra_info_urls(self) -> list((str, str, str)):
+>     def extra_info_rows(self) -> list((str, str, str)):
 >         return self._metric_source.failing_jobs_url()
 
 So, the function `failing_jobs_url` returns a list of tuples, each of them containing three strings.
