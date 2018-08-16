@@ -10,7 +10,7 @@ The metric has to have defined a dictionary `extra_info_headers`, for example:
 
 That will say that detailed information in the report will show a table with two columns, having "Job name" and "Delay (in days)" as column headers. The corresponding report data for the table will be written in `metrics.json` file under `extra_info` tag, as `col1` and `col2` tags.
 
-### URLs
+### Rows
 
 Usually, the first column of the detail table contains links, that can provide detailed information about particular issues. The concrete metric should override `def extra_info_rows() -> List` of a Metric class to provide a list of items, containing the links and other relevant data.
 
