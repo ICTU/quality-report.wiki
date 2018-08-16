@@ -26,6 +26,20 @@ In the concrete case for FailingCIJobs metric it looks like this:
 
 So, the function `failing_jobs_url` returns a list of tuples, each of them containing three strings.
 
+### Data
+
+One row of data is just a tuple that matches columns by position. An element of the tuple can be a string, which will be presented literary in the table cell:
+
+>     "my string" -> my string
+
+a link object in the form of {"href": "<url>", "text": "<link text>"}
+
+>     {"href": "http://url.eu", "text": "European URL"} -> <a href="http://url.eu" target="_blank">European URL</a>
+
+or an array, containing multiple string or link object elements, that will be placed in a single table cell separated by commas.
+
+>     ["one", "another, "third"] -> one, another, third
+
 ### Transformation
 
 The last part is a method that transforms items provided by a metric source to the `Extra_info` data format. That is done by overriding the `convert_item_to_extra_info`. The default behaviour just passes the item as is:
