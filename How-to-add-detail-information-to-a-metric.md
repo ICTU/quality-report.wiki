@@ -34,7 +34,8 @@ One row of data is just a tuple that matches columns by position. An element of 
 
 a link object in the form of {"href": "<url>", "text": "<link text>"}
 
->     {"href": "http://url.eu", "text": "European URL"} -> <a href="http://url.eu" target="_blank">European URL</a>
+>     {"href": "http://url.eu", "text": "European URL"} ->
+>                                     <a href="http://url.eu" target="_blank">European URL</a>
 
 or an array, containing multiple string or link object elements, that will be placed in a single table cell separated by commas.
 
