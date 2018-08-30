@@ -30,7 +30,9 @@ If multiple test reports need to be combined, use a list:
     COMPONENT = Component(
         ...
         metric_source_ids={
-            JUNIT_TEST_REPORT: ["http://server/path1/junit/junit.xml", "http://server/path2/junit/junit.xml"]})
+            JUNIT_TEST_REPORT: [
+                "http://server/path1/junit/junit.xml", 
+                "http://server/path2/junit/junit.xml"]})
 
 HQ reads the XML version of the Junit report, but links users to the HTML version of the report that it expects to be located at http://server/path/html/htmlReport.html if the XML url is http://server/path/junit/junit.xml. To change this, pass a regular expression and replacement to the JunitTestReport when creating it, for example:
 
