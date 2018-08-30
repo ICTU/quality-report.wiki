@@ -35,6 +35,7 @@
 * [[Jenkins]]
 * [[Jenkins test report]]
 * [[Jira filter]]
+* [[Junit test report]]
 * [[Robot Framework test report]]
 * [[SonarQube]]
 * [[Trello]]
