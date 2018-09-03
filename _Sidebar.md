@@ -30,6 +30,7 @@
 **Metric sources**
 
 * [[Bamboo test report]]
+* [[Checkmarx]]
 * [[Git]]
 * [[History]]
 * [[Jenkins]]
