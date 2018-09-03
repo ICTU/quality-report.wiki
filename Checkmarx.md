@@ -19,6 +19,6 @@ Finally, you need to tell HQ how to find the right analysis for each of the appl
 
 If you upload code manually to Checkmarx (instead of Checkmarx checking a source code repository for changes itself) you want to set the `manual_code_upload` option so HQ ignorse the scan attempts of Checkmarx for determining the date of the last scan:
 
-    CHECKMARX = metric_source.Checkmarx(manual_code_upload=False)
+    CHECKMARX = metric_source.Checkmarx(manual_code_upload=True)
 
  
