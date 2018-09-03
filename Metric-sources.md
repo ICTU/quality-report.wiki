@@ -1,11 +1,21 @@
 Metric sources are domain objects that know how to retrieve data from other tools, such as SonarQube and Jira, as input for the metrics. Metric sources need to instantiated and then registered with the project:
 
-    SONAR = metric_source.Sonar("http://sonar:9000/")
+
+    LCOV = metric_source.LCOV()
     PROJECT = Project(
        ...
-       metric_sources={metric_source.Sonar: SONAR})
+       metric_sources={metric_source.ARTCoverageReport: LCOV})
     
-Or, you can register a metric source with the domain object that uses the metric source:
+    ...
+    APP = Application(
+           ...
+        metric_source_ids={LCOV: 'http://ltp.sourceforge.net/coverage/lcov/output/index.html'})
+
+    PROJECT.add_product(APP)
+
+where LCOV is concrete implementation of a metric source represented by abstract class ARTCoverageReport.
+    
+Alternatively, you can register a metric source with the domain object that uses the metric source:
 
     COMPONENT = Component(
         ...
