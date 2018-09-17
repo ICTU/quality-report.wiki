@@ -34,7 +34,7 @@ We do that by strictly defining "source" and "display" elements, where "source" 
                         'display': 'http://owasp.dependency/nicely/formatted/report.html',
                 })
 
-The most usual situation is that one metric has one metric source, but more than one source can be attached. For example, if there is more than one Trello board used by the team, their sum can be shown in the report by putting them in an metric source id array. E.g.:
+The most usual situation is that one metric has one metric source, but more than one source can be attached. For example, if there is more than one Trello board used by the team, their sum can be shown in the report by putting them in a metric source id array. E.g.:
 
         metric_source_ids={
                 TRELLO_BOARD: ['5fe2344ae1', '63a2377eb1']
