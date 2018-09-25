@@ -2,7 +2,7 @@ HQ concerns itself with measuring software development and maintenance projects.
 
 ### Software development and maintenance domain
 
-In the software domain, HQ distinguishes the following domain objects: [[requirements|Requirements]], projects, [[processes|Processes]], teams, [[applications|Applications]], components, documents, and environments. 
+In the software domain, HQ distinguishes the following domain objects: [[requirements|Requirements]], projects, [[processes|Processes]], teams, [[products|Products]], documents, and environments. 
 
 ### Measurement domain
 
