@@ -6,6 +6,7 @@
 * [[Domain objects]]
   * [[Metric sources]]
   * [[Processes]]
+  * [[Products]]
   * [[Requirements]]
 * [[Metric options]]
 * [[Logging]]
