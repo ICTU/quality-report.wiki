@@ -38,10 +38,10 @@ Because the `Application` domain object has `OWASPDependencies` as default requi
 ## TFS OWASP Dependency Check Metric
 Configuring of OWASP report for TFS is a bit different:
 
-TFS_OWASP_DEPENDENCY_REPORT = metric_source.TfsOWASPDependencyXMLReport(
-    base_url='https://tfs.cloudapp.azure.com:8080',
-    organization='myorg', project='Space', definitions='2,3',
-    pat_token='ababacbacbul3bx6m3pnrafzkldmmn2jdbwtbkxlhopnq')
+     TFS_OWASP_DEPENDENCY_REPORT = metric_source.TfsOWASPDependencyXMLReport(`
+          base_url='https://tfs.cloudapp.azure.com:8080',`
+          organization='myorg', project='Space', definitions='2,3',`
+          pat_token='ababacbacbul3bx6m3pnrafzkldmmn2jdbwtbkxlhopnq')`
 
 base_url - base url of the tfs server
 organization - registered organization
@@ -55,7 +55,7 @@ further, the same way:
         ...
         metric_sources={metric_source.OWASPDependencyReport: TFS_OWASP_DEPENDENCY_REPORT})
 
-  APPLICATION = Application(
+     APPLICATION = Application(
         ...
         metric_source_ids={TFS_OWASP_DEPENDENCY_REPORT: 'display url'})
 
