@@ -34,3 +34,30 @@ If OWASP_DEPENDENCY_REPORT is a JenkinsOWASPDependencyReport the metric source i
 If OWASP_DEPENDENCY_REPORT is a OWASPDependencyXMLReport it's a url to the XML version of the report. HQ will assume the HTML version of the report has the same url, except for ".xml" being replaced with ".html".
 
 Because the `Application` domain object has `OWASPDependencies` as default requirement, HQ will measure the `HighPriorityOWASPDependencyWarnings`, `NormalPriorityOWASPDependencyWarnings`, and `OWASPDependencyReportAge` metrics.
+
+## TFS OWASP Dependency Check Metric
+Configuring of OWASP report for TFS is a bit different:
+
+TFS_OWASP_DEPENDENCY_REPORT = metric_source.TfsOWASPDependencyXMLReport(
+    base_url='https://tfs.cloudapp.azure.com:8080',
+    organization='myorg', project='Space', definitions='2,3',
+    pat_token='ababacbacbul3bx6m3pnrafzkldmmn2jdbwtbkxlhopnq')
+
+base_url - base url of the tfs server
+organization - registered organization
+project - project name
+definitions - comma separated list of build definition ids that come in the metric
+pat_token - personal access token, created in TFS
+
+further, the same way:
+
+     PROJECT = Project(
+        ...
+        metric_sources={metric_source.OWASPDependencyReport: TFS_OWASP_DEPENDENCY_REPORT})
+
+  APPLICATION = Application(
+        ...
+        metric_source_ids={TFS_OWASP_DEPENDENCY_REPORT: 'display url'})
+
+As metric source id, this metric takes url that will be exposed in the report as a reference link.
+
