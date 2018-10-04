@@ -43,11 +43,11 @@ Configuring of OWASP report for TFS is a bit different:
           organization='myorg', project='Space', definitions='2,3',`
           pat_token='ababacbacbul3bx6m3pnrafzkldmmn2jdbwtbkxlhopnq')`
 
-base_url - base url of the tfs server
-organization - registered organization
-project - project name
-definitions - comma separated list of build definition ids that come in the metric
-pat_token - personal access token, created in TFS
+* base_url - base url of the tfs server
+* organization - registered organization
+* project - project name
+* definitions - comma separated list of build definition ids that come in the metric
+* pat_token - personal access token, created in TFS
 
 further, the same way:
 
