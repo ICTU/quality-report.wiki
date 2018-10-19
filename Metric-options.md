@@ -38,6 +38,10 @@ To capture a plan for paying back the technical debt, you can use the `DynamicTe
                     80, datetime.datetime(2018, 6, 30),  # Target value and date
                     explanation="Agreed with product owner to increase coverage to 80% before end of Q2."))})
 
+Don't forget to import the datetime package at the top of your project definition:
+
+    import datetime
+
 ### Add comments
 
 To add comments to a metric simply add it to the metric options:
