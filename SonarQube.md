@@ -30,4 +30,4 @@ If you are using Sonar 6.7 (or later) with Branch Analysis plug-in, and you regi
 
 ## Quality profile requirements
 
-Several of the HQ code quality metrics, such as the complexity of the source code and the number of parameters of methods, need specific rules to be activated in the SonarQube quality profiles. The [ICTU SonarQube Docker image](https://github.com/ICTU/sonar) automatically turns these on. See for the [rules](https://github.com/ICTU/sonar/tree/master/rules) that need to be activated per language. 
+Several of the HQ code quality metrics, such as the complexity of the source code and the number of parameters of methods, need specific rules to be activated in the SonarQube quality profiles. The [ICTU SonarQube Docker image](https://github.com/ICTU/sonar) automatically turns these on. See the [rules](https://github.com/ICTU/sonar/tree/master/rules) that need to be activated per language. 
