@@ -4,13 +4,13 @@
 * [[Getting started]]
 * [[Run demo HQ report]]
 * [[Domain objects]]
+  * Metrics
+    * [[Metric states]]
+    * [[Metric options]]
   * [[Metric sources]]
   * [[Processes]]
   * [[Products]]
   * [[Requirements]]
-* Metrics
-  * [[Metric states]]
-  * [[Metric options]]
 * [[Logging]]
 
 **Metrics**
