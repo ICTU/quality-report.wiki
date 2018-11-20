@@ -8,7 +8,9 @@
   * [[Processes]]
   * [[Products]]
   * [[Requirements]]
-* [[Metric options]]
+* Metrics
+  * [[Metric states]]
+  * [[Metric options]]
 * [[Logging]]
 
 **Metrics**
