@@ -1,4 +1,4 @@
-HQ concerns itself with measuring software development and maintenance projects. As such it works with to domains: the domain of measurement and the domain of software development and maintenance. You'll need both domains to configure quality reports.
+HQ concerns itself with measuring software development and maintenance projects. As such it works with two domains: the domain of measurement and the domain of software development and maintenance. You'll need both domains to configure quality reports.
 
 ### Software development and maintenance domain
 
