@@ -33,10 +33,7 @@ If you are using Sonar 6.7 (or later) with Branch Analysis plug-in, and you regi
 Several of the HQ code quality metrics, such as the complexity of the source code and the number of parameters of methods, need specific rules to be activated in the SonarQube quality profiles. At the moment these are:
 
 * Suppression rules: `squid:NoSonar`, `csharpsquid:S1309`, `squid:S1309`, `squid:S1310`, `squid:S1315`, `Pylint:I0011`, `Pylint:I0020`
-* Complexity: `checkstyle:com.puppycrawl.tools.checkstyle.checks.metrics.CyclomaticComplexityCheck`, `pmd:CyclomaticComplexity`, `squid:MethodCyclomaticComplexity`, `csharpsquid:S1541',
-                      'csharpsquid:FunctionComplexity',
-                      'javascript:FunctionComplexity',
-                      'Web:ComplexityCheck',
-                      'python:FunctionComplexity',
-                      'vbnet:S1541',
-                      'tslint:cyclomatic-complexity')
+* Complexity: `checkstyle:com.puppycrawl.tools.checkstyle.checks.metrics.CyclomaticComplexityCheck`, `pmd:CyclomaticComplexity`, `squid:MethodCyclomaticComplexity`, `csharpsquid:S1541', `csharpsquid:FunctionComplexity`, `javascript:FunctionComplexity`, `Web:ComplexityCheck`, `python:FunctionComplexity`, `vbnet:S1541`, `tslint:cyclomatic-complexity`
+* Long methods: `squid:S138`, `checkstyle:com.puppycrawl.tools.checkstyle.checks.metrics.JavaNCSSCheck`, `Pylint:R0915`, `Web:LongJavaScriptCheck`
+* Many parameters: `checkstyle:com.puppycrawl.tools.checkstyle.checks.metrics.ParameterNumberCheck`, `pmd:ExcessiveParameterList`, `csharpsquid:S107`, `squid:S00107`, `javascript:ExcessiveParameterList`, `python:S107`
+* Commented code: `csharpsquid:S125`, `csharpsquid:CommentedCode`, `squid:CommentedOutCodeLine`,  `javascript:CommentedCode`, `python:S125`, `Web:AvoidCommentedOutCodeCheck`
