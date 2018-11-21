@@ -41,21 +41,23 @@ Your token should be ready to be used.
 
 Configure metric source like:
 
-> SHAREPOINT_PLANNER = metric_source.SharepointPlanner(url='https://tasks.office.com/ictubeheer.onmicrosoft.com/nl-NL/',
->                                                    client_id='<Client ID>',
->                                                    client_secret='<ClientSecret>',
->                                                    refresh_token_location='refresh_token.json')
+    SHAREPOINT_PLANNER = metric_source.SharepointPlanner(
+        url='https://tasks.office.com/ictubeheer.onmicrosoft.com/nl-NL/',
+        client_id='<Client ID>',
+        client_secret='<ClientSecret>',
+        refresh_token_location='refresh_token.json'
+    )
 
 
-> PROJECT = Project('Organization name', name='Quality Report',
->                   metric_sources={
->                       ...
->                       metric_source.ActionLog: SHAREPOINT_PLANNER,
->                       ...
->                   },
->                   metric_source_ids={
->                       ...
->                       SHAREPOINT_PLANNER: ['<Plan1 Id>', '<Plan2 Id>'],
->                       ...
->                   },
+    PROJECT = Project('Organization name', name='Quality Report',
+                       metric_sources={
+                           ...
+                           metric_source.ActionLog: SHAREPOINT_PLANNER,
+                           ...
+                       },
+                       metric_source_ids={
+                           ...
+                           SHAREPOINT_PLANNER: ['<Plan1 Id>', '<Plan2 Id>'],
+                           ...
+                       },
 
