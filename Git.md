@@ -26,3 +26,7 @@ It's also possible to register multiple Git repositories with the project and us
             ...
             GIT_BAR: 'src/'})
 
+By default, HQ uses a timeout of 120 seconds for actions like cloning a repository. If that's not sufficient you can increase the timeout when creating the Git metric source:
+
+    GIT = metric_source.Git(url='http://www.gitlab.my.org/abc/abc.git', 
+                            username="user", password="pass", timeout=600)  # 10 minute time out
