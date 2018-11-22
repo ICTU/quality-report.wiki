@@ -18,7 +18,7 @@ When you create the application, be sure to note the following:
 
 * Your Organization ID - ask your Azure your admin
 * Client ID (i.e. Application ID) - will be generated when you create the app
-* ClientSecret - on Keys section enter key name ClientSecret and generate it
+* ClientSecret - on Keys section enter key name: "ClientSecret", and generate it
 
 When configuring permissions, be sure to have those:
 
