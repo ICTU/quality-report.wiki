@@ -37,7 +37,7 @@
 * [[Git]]
 * [[History]]
 * [[Jenkins]]
-* [[GitLab]]
+* [[GitLabCI]]
 * [[Jenkins test report]]
 * [[Jira filter]]
 * [[Junit test report]]
