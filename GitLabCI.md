@@ -1,6 +1,6 @@
 To use GitLab as a metric source for [[CI server metrics|CI-server-metrics]], create a GitLab instance and add it to the project:
 
-    GITLAB = metric_source.GitLabCI("http://gitlab.com/", "MyProj", private_token="ab12...")
+    GITLAB = metric_source.GitLabCI("http://gitlab.com/", "my.namespace/my-project", private_token="ab12...")
     PROJECT = Project(
         ...
         metric_sources={metric_source.CIServer: GITLAB})
