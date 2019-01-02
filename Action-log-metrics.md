@@ -6,10 +6,18 @@ First, create an action log metric source. The action log metric sources support
         appkey="<see Trello page on how to find the appkey>",
         token="<see Trello page on how to find the token>"))
 
-and [[Wekan]]:
+or [[Wekan]]:
 
     ACTION_BOARD = metric_source.WekanBoard(
         url="http://wekan", username="username", password="password")
+
+
+and you can also base it on a certain [[Jira filter]]:
+
+    ACTION_BOARD = metric_source.JiraActionList('https://jira.ictu-sd.nl/jira',
+        username="username", password="password", field_name='custom_due_date' )
+
+optional argument `field_name` has the default of `duedate`, but because of controversial default access policy, this field is rarely used for the purpose. If you denoted a custom date field as the due date, set it here as the `field_name`.
 
 Second, add the action log to the project:
 
