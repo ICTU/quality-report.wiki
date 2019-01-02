@@ -6,11 +6,19 @@ First, create an action log metric source. The action log metric sources support
         appkey="<see Trello page on how to find the appkey>",
         token="<see Trello page on how to find the token>"))
 
-or [[Wekan]]:
+[[Wekan]]:
 
     ACTION_BOARD = metric_source.WekanBoard(
         url="http://wekan", username="username", password="password")
 
+[[Sharepoint Planner]]:
+
+    ACTION_BOARD = metric_source.SharepointPlanner(
+        url='https://tasks.office.com/whoever.onmicrosoft.com/nl-NL/',
+        client_id='<Client ID>',
+        client_secret='<ClientSecret>',
+        refresh_token_location='refresh_token.json'
+    )
 
 and you can also base it on a certain [[Jira filter]]:
 
@@ -26,7 +34,7 @@ Second, add the action log to the project:
         added_requirements={requirement.TrackActions},
         metric_sources={metric_source.ActionLog: ACTION_BOARD})
 
-Third, add the metric source id (the board id of the [[Wekan]] board, the object id of the [[Trello]] board or filter id of the [[Jira filter]]) to the domain object that has the track actions requirement:
+Third, add the metric source id (the board id of the [[Wekan]] board, the object id of the [[Trello]] board, the plan id of [[Sharepoint Planner]] or filter id of the [[Jira filter]]) to the domain object that has the track actions requirement:
 
     PROJECT = Project(
         ...
