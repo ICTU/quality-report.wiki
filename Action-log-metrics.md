@@ -26,7 +26,7 @@ Second, add the action log to the project:
         added_requirements={requirement.TrackActions},
         metric_sources={metric_source.ActionLog: ACTION_BOARD})
 
-Third, add the metric source id (the board id of the [[Wekan]] board or the object id of the [[Trello]] board) to the domain object that has the track actions requirement:
+Third, add the metric source id (the board id of the [[Wekan]] board, the object id of the [[Trello]] board or filter id of the [[Jira filter]]) to the domain object that has the track actions requirement:
 
     PROJECT = Project(
         ...
