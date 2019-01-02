@@ -38,7 +38,7 @@ Third, add the metric source id (the board id of the [[Wekan]] board, the object
 
     PROJECT = Project(
         ...
-        metric_source_ids={ACTION_BOARD: "<see Wekan or Trello page on how to find the board or object id>"})
+        metric_source_ids={ACTION_BOARD: "<see the metric source page for id format>"})
 
 The action requirement needs to be added explicitly as it's an optional [[requirement|Requirements]].
  
