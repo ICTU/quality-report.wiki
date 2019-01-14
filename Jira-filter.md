@@ -21,3 +21,5 @@ If the Jira filter is used for summing values or counting issues that have a cer
 
     MANUAL_LOGICAL_TEST_CASES = metric_source.JiraFilter("http://jira/", field_name="customfield_10010")
     READY_USER_STORY_POINTS = metric_source.JiraFilter("http://jira/", field_name="customfield_100011")
+
+Jira filter is implemented with maximum of 1000 issues in the result set.
