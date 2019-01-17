@@ -5,6 +5,10 @@ To use Git as a metric source for [[version control system metrics|version-contr
         ...
         metric_sources={metric_source.VersionControlSystem: GIT})
 
+By default, HQ measures the number of unmerged branches with respect to the master branch. To use a different branch, pass it to the Git instance:
+
+    GIT = metric_source.Git(url='http://www.gitlab.my.org/abc/abc.git', username="user", password="pass", branch="develop")
+
 It's also possible to register multiple Git repositories with the project and use different repositories for different applications or components:
 
     GIT_FOO = metric_source.Git(url='http://www.gitlab.my.org/abc/foo.git', username="user", password="pass")
