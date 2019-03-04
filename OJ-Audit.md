@@ -10,10 +10,11 @@ And add it to the project:
         ...
         metric_sources={metric_source.OJAuditReport: OJAUDIT_REPORT})
 
-Next, you need to tell HQ which url(s) to use:
+Next, you need to tell HQ to measure the OJ Audit violations (because it's not a default requirement) and which url(s) to use:
 
     APPLICATION = Application(
         ...
+        added_requirements=[requirement.OJAuditViolations],
         metric_source_ids={
             OJAUDIT_REPORT: "http://server/path/ojaudit/ojaudit.xml"})
 
@@ -21,6 +22,7 @@ If multiple test reports need to be combined, use a list:
 
     APPLICATION = Application(
         ...
+        added_requirements=[requirement.OJAuditViolations],
         metric_source_ids={
             OJAUDIT_REPORT: [
                 "http://server/path1/ojaudit/ojaudit.xml", 
