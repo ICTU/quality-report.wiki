@@ -24,5 +24,7 @@ Finally, add it to the application:
 
 Metric source id is url to the CSV report produced during automatic testing.
 
-### How to produce accessibility report 
+### How to produce accessibility report during automated testing with [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
+
+to be written
 
