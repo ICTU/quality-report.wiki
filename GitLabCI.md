@@ -13,6 +13,6 @@ By providing a list of project names, the jobs of all the projects will be consi
 
 At the end, it is possible to filter the set of jobs that would come into the consideration, using regular expressions. For example:
 
-    GITLAB = metric_source.GitLabCI("http://gitlab.com/", "Proj_1", _re=branch_re'\S*_\d',  private_token="ab123...")
+    GITLAB = metric_source.GitLabCI("http://gitlab.com/", "Proj_1", branch_re='\S*_\d',  private_token="ab123...")
 
 will consider 'Job_1' and not 'Job42'.
