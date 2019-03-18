@@ -1,6 +1,6 @@
 To make HQ report on Continuous Integration (CI) server metrics the project needs to have a CI server metric source and the environment domain objects need to have a metric source id.
 
-First, create a CI server. The only CI server currently supported as metric source for CI metrics is [[Jenkins|Jenkins]]:
+First, create a CI server. The CI servers currently supported are [[Jenkins|Jenkins]] and [[GitlabCI|GitlabCI]]. We will use Jenkins in this example. The metric source is defined like this:
 
     JENKINS = metric_source.Jenkins('http://jenkins/')
 
