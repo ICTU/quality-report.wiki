@@ -15,6 +15,7 @@
 
 **Metrics**
 
+* [[Accessibility metric]]
 * [[Action log metrics]]
 * [[Aggregated test coverage metrics]]
 * [[CI server metrics]]
@@ -35,9 +36,9 @@
 * [[Bamboo test report]]
 * [[Checkmarx]]
 * [[Git]]
+* [[GitLabCI]]
 * [[History]]
 * [[Jenkins]]
-* [[GitLabCI]]
 * [[Jenkins test report]]
 * [[Jira Action List]]
 * [[Jira filter]]
