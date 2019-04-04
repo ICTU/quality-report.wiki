@@ -28,7 +28,7 @@ Metric source id is url to the CSV report produced during automatic testing.
 
 You can run your Axe analysis and produce CSV report using [@ictu/axe-reports](https://github.com/ICTU/axe-reports) package.
 
-## Using [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
+#### Using [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
 
 If you are using @ictu/testx for ART, you can perform your accessibility testing at the same time. Just be sure to:
 * Use the version of @ictu/testx v2.12.0 or higher
