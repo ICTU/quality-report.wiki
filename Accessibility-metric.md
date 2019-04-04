@@ -31,7 +31,7 @@ You can run your Axe analysis and produce CSV report using [@ictu/axe-reports](h
 #### Using [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
 
 If you are using @ictu/testx for ART, you can perform your accessibility testing at the same time. Just be sure to:
-* Use the version of @ictu/testx v2.12.0 or higher
+* Use the version of @ictu/testx v2.12.3 or higher
 * Add `analyze accessibility` to your tests.e.g.
 >     - go to:
 >         url: /page-to-analyze
