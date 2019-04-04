@@ -38,3 +38,5 @@ If you are using @ictu/testx for ART, you can perform your accessibility testing
 >     - wait to appear:
 >         el1: page-title
 >     - analyze accessibility:
+
+You will find your results in testresults/axe/accessibility-test-results.csv
