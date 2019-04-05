@@ -12,7 +12,7 @@ or
 
     AXE = metric_source.AxeReport(authorization_token='eyJ0eXAiOi...')
 
-in the case of token authorization.
+in the case of bearer token authorization.
 
 Then, add the report to the project:
 
