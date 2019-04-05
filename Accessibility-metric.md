@@ -4,7 +4,17 @@ In the project configuration file, the following has to be done:
 
     AXE = metric_source.AxeReport()
 
-Add the report to the project:
+Credentials can be supplied as initialization parameters. For basic http authentication:
+
+    AXE = metric_source.AxeReport(username='un', password='pwd')
+
+or
+
+    AXE = metric_source.AxeReport(authorization_token='eyJ0eXAiOi...')
+
+in the case of token authorization.
+
+Then, add the report to the project:
 
     PROJECT = Project(
         ...
@@ -28,7 +38,7 @@ Metric source id is url to the CSV report produced during automatic testing.
 
 #### Using [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
 
-If you are using @ictu/testx for ART, you can perform your accessibility testing at the same time. Just be sure to:
+If @ictu/testx is used for ART, accessibility testing can be performed at the same time. Just be sure to:
 * Use the version of @ictu/testx v2.12.3 or higher
 * Add `analyze accessibility` to your tests.e.g.
 >     - go to:
