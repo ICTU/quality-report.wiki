@@ -26,8 +26,6 @@ Metric source id is url to the CSV report produced during automatic testing.
 
 ### How to produce accessibility CSV report
 
-You can run your Axe analysis and produce CSV report using [@ictu/axe-reports](https://github.com/ICTU/axe-reports) package.
-
 #### Using [@ictu/testx](https://www.npmjs.com/package/@ictu/testx)
 
 If you are using @ictu/testx for ART, you can perform your accessibility testing at the same time. Just be sure to:
@@ -40,3 +38,8 @@ If you are using @ictu/testx for ART, you can perform your accessibility testing
 >     - analyze accessibility:
 
 You will find your results in testresults/axe/accessibility-test-results.csv
+
+#### Using selenium-webdriver directly
+
+If you are not using testx, you can run your Axe analysis and produce CSV report using [@ictu/axe-reports](https://github.com/ICTU/axe-reports) package. Please, refer to the package help page for more info and examples.
+
