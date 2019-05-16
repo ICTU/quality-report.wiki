@@ -18,6 +18,13 @@ Finally add it to the Application or component:
         ...
         metric_source_ids={BACKLOG: 'dummy'})
 
+### Customization
+
+The main idea of this metric source is to allow to the user a certain level of freedom in defining criteria. That freedom is limited by capabilities of jql. Basically, a user can define his own jql query for every aspect of backlog metrics.
+
+For example, if we want to customize the metrics in a way that only user stories created in last eight weeks are counted, we can replace jql stored in JQL_CONFIG variable:
+
+    metric_source.jira_backlog.JQL_CONFIG["nr_user_stories"]='project = "{project}" AND type = Story AND created >= -8w'
 
 
 
