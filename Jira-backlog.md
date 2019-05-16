@@ -1,4 +1,4 @@
-JiraBacklog implements Backlog interface, that is used by [logical test case metrics](https://x.x) and [user story metrics](https://x.x).
+JiraBacklog implements Backlog interface, that is used by [logical test case metrics](https://github.com/ICTU/quality-report/wiki/Logical-test-case-metrics) and [user story metrics](https://github.com/ICTU/quality-report/wiki/User-story-metrics).
 
 The simplest way of configuring this would be:
 
